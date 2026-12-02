@@ -1,20 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import PrivacyPage from "@/components/legal/PrivacyPage";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Tekktopia",
+export const metadata: Metadata = pageMetadata({
+  title: "Privacy Policy",
   description:
-    "Read Tekktopia's Privacy Policy to understand how we collect, use, and protect your personal data in accordance with UK GDPR and the Data Protection Act 2018.",
-  alternates: {
-    canonical: "https://tekktopialtd.com/privacy",
-  },
-  openGraph: {
-    title: "Privacy Policy | Tekktopia",
-    description:
-      "How Tekktopia collects, uses, and safeguards your personal information.",
-    url: "https://tekktopialtd.com/privacy",
-  },
-};
+    "How Tekktopia collects, uses and protects your personal data.",
+  path: "/privacy",
+  keywords: [],
+});
 
 export default function Page() {
   return <PrivacyPage />;

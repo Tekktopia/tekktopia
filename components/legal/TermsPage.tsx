@@ -7,7 +7,7 @@ const sections = [
     heading: "Acceptance of Terms",
     body: (
       <p>
-        By accessing or using the Tekktopia website (tekktopialtd.com) or
+        By accessing or using the Tekktopia website (tekktopia.com) or
         engaging with our services, you confirm that you have read, understood,
         and agree to be bound by these Terms of Use and our Privacy Policy. If
         you do not agree, please discontinue use of our website and services

@@ -24,13 +24,13 @@ const STEPS: Step[] = [
   {
     num: "01", icon: Search, color: "#3B82F6", glow: "rgba(59,130,246,0.18)",
     title: "Discovery & Strategy",
-    body: "We map your business goals, technical landscape, and full scope before a single line of code is written. A dedicated strategist owns this phase end to end.",
+    body: "We map your business goals, current systems, and full scope before a single line of code is written. A dedicated strategist owns this phase end to end.",
     tags: ["Workshop", "Audit", "Roadmap"],
   },
   {
     num: "02", icon: PenTool, color: "#8B5CF6", glow: "rgba(139,92,246,0.18)",
     title: "Design & Architecture",
-    body: "UX flows, system design, and tech stack decisions built for scalability and performance. Pixel-perfect Figma handoffs and design tokens ready for dev.",
+    body: "UX flows, system design, and tech stack decisions built for scalability and performance. Detailed Figma designs the developers can build from directly.",
     tags: ["UX Design", "System Design", "Tech Stack"],
   },
   {
@@ -48,7 +48,7 @@ const STEPS: Step[] = [
   {
     num: "05", icon: Rocket, color: "#F97316", glow: "rgba(249,115,22,0.18)",
     title: "Launch & Ongoing Support",
-    body: "Seamless deployment, monitoring setup, and 24/7 managed support. Your success doesn't end at launch — it begins there. We stay on.",
+    body: "Deployment, monitoring setup, and 24/7 managed support. Your success doesn't end at launch — it begins there. We stay on.",
     tags: ["Deployment", "Monitoring", "24/7 Support"],
   },
 ];

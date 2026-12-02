@@ -3,11 +3,10 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, Phone, ArrowUpRight, CheckCircle, Loader2 } from "lucide-react";
+import { Mail, Phone, MapPin, ArrowUpRight, CheckCircle, Loader2 } from "lucide-react";
 import {
   FaLinkedinIn,
   FaXTwitter,
-  FaGithub,
   FaInstagram,
 } from "react-icons/fa6";
 import { useForm, ValidationError } from "@formspree/react";
@@ -166,6 +165,7 @@ const SERVICE_LINKS = [
 
 const COMPANY_LINKS = [
   { label: "About Us", href: "/about" },
+  { label: "Tech Company in Lagos", href: "/tech-company-lagos-nigeria" },
   { label: "Projects", href: "/projects" },
   { label: "Our Team", href: "/team" },
   { label: "Careers", href: "/careers" },
@@ -335,7 +335,7 @@ export default function Footer() {
               info@tekktopia.com
             </a>
             <a
-              href="tel:+2348154332992"
+              href="tel:+2348105963769"
               className="inline-flex items-center gap-2.5 w-fit"
               style={{
                 fontSize: 13,
@@ -350,31 +350,20 @@ export default function Footer() {
                 style={{ width: 14, height: 14, flexShrink: 0 }}
                 strokeWidth={1.8}
               />
-              {/* +234 815 433 2992 */}
-              +234 902 254 2963
+              +234 810 596 3769
             </a>
-            <a
-              href="tel:+2348094140706"
-              className="inline-flex items-center gap-2.5 w-fit"
+            <address
+              className="inline-flex items-start gap-2.5 not-italic"
               style={{
                 fontSize: 13,
                 fontWeight: 400,
-                color: "rgba(255,255,255,0.45)",
-                transition: "color 0.2s",
+                lineHeight: 1.5,
+                color: isLight ? "rgba(15,23,42,0.45)" : "rgba(255,255,255,0.45)",
               }}
-              onMouseEnter={(e) =>
-                (e.currentTarget.style.color = "rgba(255,255,255,0.85)")
-              }
-              onMouseLeave={(e) =>
-                (e.currentTarget.style.color = "rgba(255,255,255,0.45)")
-              }
             >
-              {/* <Phone
-                style={{ width: 14, height: 14, flexShrink: 0 }}
-                strokeWidth={1.8}
-              /> */}
-              {/* +234 809 414 0706 */}
-            </a>
+              <MapPin style={{ width: 14, height: 14, flexShrink: 0, marginTop: 2 }} strokeWidth={1.8} />
+              43 Baale Street, Igbo-Efon, Lagos, Nigeria
+            </address>
           </div>
 
           {/* Social icons */}
@@ -515,10 +504,10 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="www.topiadesk.com">TopiaDesk</a>
+              <a href="https://www.topiadesk.com" target="_blank" rel="noopener noreferrer">TopiaDesk</a>
             </li>
             <li>
-              <label="Apex POB" isLight={isLight} />
+              <ComingSoonItem label="Apex POB" isLight={isLight} />
             </li>
           </ul>
         </div>
@@ -634,7 +623,7 @@ export default function Footer() {
                 fontFamily: "monospace",
               }}
             >
-              Registered in England &amp; Wales.
+              Registered in Lagos, Nigeria.
             </p> */}
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-2">

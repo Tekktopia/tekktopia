@@ -1,20 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import ProjectsPage from "@/components/projects/ProjectsPage";
 
-export const metadata: Metadata = {
-  title: "Projects | Tekktopia",
+export const metadata: Metadata = pageMetadata({
+  title: "Projects — Software Built in Lagos, Nigeria",
   description:
-    "Explore featured projects built by Tekktopia — e-commerce platforms, fintech apps, cloud migrations, AI solutions, and more, for clients across Africa and Europe.",
-  alternates: {
-    canonical: "https://tekktopialtd.com/projects",
-  },
-  openGraph: {
-    title: "Our Projects | Tekktopia",
-    description:
-      "A curated showcase of the products, platforms, and digital solutions we've built for clients worldwide.",
-    url: "https://tekktopialtd.com/projects",
-  },
-};
+    "Projects delivered by Tekktopia, a Lagos software and IT company: e-commerce platforms, fintech apps, cloud migrations and AI solutions for clients in Nigeria, Africa and Europe.",
+  path: "/projects",
+});
 
 export default function Page() {
   return <ProjectsPage />;

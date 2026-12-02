@@ -181,7 +181,7 @@ export default function OurTeamPage() {
                 lineHeight: 1.85,
               }}
             >
-              A focused, battle-tested team of engineers, designers, and
+              A small, experienced team of engineers, designers, and
               strategists — each one hand-picked for their craft and their
               character.
             </p>

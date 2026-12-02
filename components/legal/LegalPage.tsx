@@ -278,7 +278,7 @@ export default function LegalPage({
               >
                 Contact us
               </Link>
-              . Tekktopia Limited &mdash; Registered in England &amp; Wales.
+              . Tekktopia Limited &mdash; Registered in Lagos, Nigeria.
             </p>
           </div>
         </div>

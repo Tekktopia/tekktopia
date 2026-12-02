@@ -9,8 +9,8 @@ const sections = [
       <p>
         Tekktopia Limited (&ldquo;Tekktopia&rdquo;, &ldquo;we&rdquo;,
         &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is a technology company
-        registered in England and Wales. We are the data controller for personal
-        information collected through our website (tekktopialtd.com) and our
+        registered in Lagos, Nigeria. We are the data controller for personal
+        information collected through our website (tekktopia.com) and our
         services. You can contact us at{" "}
         <a
           href="mailto:info@tekktopia.com"

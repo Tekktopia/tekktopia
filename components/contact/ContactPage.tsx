@@ -28,15 +28,15 @@ const CONTACT_INFO = [
   {
     icon: Phone,
     label: "Call us",
-    value: "+234 800 000 0000",
-    href: "tel:+2348000000000",
+    value: "+234 810 596 3769",
+    href: "tel:+2348105963769",
     color: "#10B981",
   },
   {
     icon: MapPin,
     label: "Find us",
-    value: "Lagos, Nigeria",
-    href: "#",
+    value: "43 Baale Street, Igbo-Efon, Lagos",
+    href: "https://www.google.com/maps/search/?api=1&query=43+Baale+Street+Igbo-Efon+Lagos+Nigeria",
     color: "#F97316",
   },
   {

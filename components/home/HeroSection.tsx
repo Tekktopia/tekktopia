@@ -13,7 +13,7 @@ const TICKER = [
   "AI & Emerging Tech","Product Design","IT Consulting","Mobile & Web Dev","IT Support",
 ];
 const STATS = [
-  { end:2,   suf:"+",    label:"Projects Delivered", icon:FolderOpen  },
+  { end:15,  suf:"+",    label:"Projects Delivered", icon:FolderOpen  },
   { end:98,  suf:"%",    label:"Client Retention",   icon:Users       },
   { end:2,   suf:"+",    label:"Years in Market",    icon:CalendarDays },
   { end:24,  suf:"/7",   label:"Expert Support",     icon:Headphones  },
@@ -277,6 +277,9 @@ function PacketSnifferCard() {
 }
 
 // ════════════════════════════════════════════════════════════════════════════════
+// Random pause between glitch bursts (kept outside the component so React treats it as event-only).
+const glitchPause = () => 1.0 + Math.random() * 1.8;
+
 export default function HeroSection() {
   const { theme } = useTheme();
   const isLight = theme === "light";
@@ -299,7 +302,7 @@ export default function HeroSection() {
     el.style.fontStyle = "italic";
     gsap.to(el, { color, duration: 0.35, ease: "power2.out" });
 
-    const tl = gsap.timeline({ repeat: -1, repeatDelay: 1.0 + Math.random() * 1.8 });
+    const tl = gsap.timeline({ repeat: -1, repeatDelay: glitchPause() });
     tl.to(el, { x: -5, skewX: -6, filter: "brightness(1.7) contrast(1.3)", textShadow: "5px 0 rgba(255,40,40,0.9), -5px 0 rgba(0,220,255,0.9)", opacity: 0.75, duration: 0.04, ease: "none" })
       .to(el, { x: 6,  skewX: 4,  filter: "brightness(0.6) contrast(1.8)", textShadow: "-4px 0 rgba(255,40,40,0.95), 4px 0 rgba(0,220,255,0.95)", opacity: 1, duration: 0.04, ease: "none" })
       .to(el, { x: -3, skewX: -2, filter: "brightness(1.3)", textShadow: "2px 0 rgba(255,40,40,0.55), -2px 0 rgba(0,220,255,0.55)", opacity: 0.88, duration: 0.05, ease: "none" })
@@ -614,7 +617,7 @@ export default function HeroSection() {
             <span className="relative inline-flex rounded-full w-1.5 h-1.5" style={{ background: isLight ? "#2563EB" : "#60A5FA" }} />
           </span>
           <span style={{ fontFamily:"monospace", fontSize:10, textTransform:"uppercase", letterSpacing:"0.26em", color: isLight ? "#1D4ED8" : "#93C5FD" }}>
-            Enterprise Technology Services
+            Technology Company · Lagos, Nigeria
           </span>
         </div>
 
@@ -642,8 +645,7 @@ export default function HeroSection() {
         {/* Sub-copy */}
         <p className="h-sub max-w-[440px] leading-relaxed mb-14"
           style={{ fontSize:"clamp(15px,1.7vw,17px)", color: isLight ? "rgba(15,23,42,0.55)" : "rgba(255,255,255,0.42)", fontWeight:300, lineHeight:1.75 }}>
-          End-to-end technology services for businesses that refuse to stand still.
-          Software. Cloud. Security. We build what powers your growth.
+          A Lagos technology company. We build software and look after the IT that Nigerian businesses run on.
         </p>
 
         {/* CTA buttons */}

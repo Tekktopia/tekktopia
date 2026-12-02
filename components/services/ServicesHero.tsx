@@ -100,8 +100,8 @@ export default function ServicesHero() {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-8">
           {[
             { num: "10",   label: "Services"         },
-            { num: "50+",  label: "Clients Served"   },
-            { num: "120+", label: "Projects Shipped" },
+            { num: "10+",  label: "Clients Served"   },
+            { num: "15+",  label: "Projects Shipped" },
             { num: "24/7", label: "Support & SLA"    },
           ].map(({ num, label }) => (
             <div key={label} className="sh-stat flex flex-col gap-1">

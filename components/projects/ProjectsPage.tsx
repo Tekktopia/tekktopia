@@ -6,76 +6,57 @@ import gsap from "gsap";
 import { CTABanner } from "@/components/home";
 import { useTheme } from "@/context/ThemeContext";
 
-const CATEGORIES = ["All", "Web App", "Mobile", "Cloud", "AI / ML", "Design"];
+const CATEGORIES = ["All", "Web App", "Website", "Our Products"];
 
+/** Real client work only. Other clients are listed in OTHER_CLIENTS below. */
 const PROJECTS = [
   {
     id: 1,
-    title: "E-Commerce Platform",
-    client: "RetailMax Nigeria",
+    title: "Rent Tracker & Client Portal",
+    client: "Almond & Gavel",
     category: "Web App",
     description:
-      "A full-stack e-commerce solution with real-time inventory management, payment integration, and AI-powered product recommendations serving thousands of daily shoppers.",
-    tags: ["Next.js", "Node.js", "PostgreSQL", "Stripe"],
-    color: "#3B82F6",
-    year: "2024",
+      "Rent tracking for a Lagos legal and property firm and its landlord clients: tenancy schedules, part payments, automatic email reminders, receipts, push alerts and a document drive. Self-hosted on the firm's own server.",
+    tags: ["React", "Node.js", "PostgreSQL", "Docker"],
+    color: "#F59E0B",
+    year: "2026",
   },
   {
     id: 2,
-    title: "FinTech Mobile App",
-    client: "PocketSave",
-    category: "Mobile",
+    title: "Real Estate Booking Platform",
+    client: "CribXpert",
+    category: "Web App",
     description:
-      "Cross-platform savings and investment app featuring biometric authentication, real-time portfolio tracking, and automated savings rules for users across West Africa.",
-    tags: ["React Native", "TypeScript", "Firebase", "Plaid"],
-    color: "#10B981",
-    year: "2024",
+      "A property platform for guests and hosts, with listings, bookings, KYC checks, payments, messaging and an admin portal for the operations team.",
+    tags: ["React", "TypeScript", "Supabase", "Tailwind"],
+    color: "#EF4444",
+    year: "Live",
   },
   {
     id: 3,
-    title: "Cloud Infrastructure Migration",
-    client: "LogiFreight Ltd",
-    category: "Cloud",
+    title: "Company Website",
+    client: "Linerose Financials",
+    category: "Website",
     description:
-      "End-to-end migration from on-premises servers to AWS, reducing infrastructure costs by 60% and improving uptime to 99.9% with a zero-downtime cutover strategy.",
-    tags: ["AWS", "Terraform", "Docker", "Kubernetes"],
-    color: "#F97316",
-    year: "2023",
+      "A new website for a Canadian financial services firm: clear service pages, fast loading and easy contact for new clients.",
+    tags: ["React", "TypeScript", "Vercel"],
+    color: "#10B981",
+    year: "2026",
   },
   {
     id: 4,
-    title: "AI Document Intelligence",
-    client: "LexAI Solutions",
-    category: "AI / ML",
+    title: "TopiaDesk",
+    client: "Tekktopia",
+    category: "Our Products",
     description:
-      "An intelligent document processing platform that extracts, classifies, and summarises legal and financial documents at scale using large language models.",
-    tags: ["Python", "OpenAI", "FastAPI", "React"],
-    color: "#8B5CF6",
-    year: "2024",
-  },
-  {
-    id: 5,
-    title: "HR Management System",
-    client: "CorpConnect Africa",
-    category: "Web App",
-    description:
-      "A comprehensive HR platform covering recruitment, onboarding, payroll, leave management, and performance reviews for an organisation of 500+ employees.",
-    tags: ["React", "Django", "MySQL", "AWS S3"],
-    color: "#EC4899",
-    year: "2023",
-  },
-  {
-    id: 6,
-    title: "Brand Identity & Design System",
-    client: "GreenVault Energy",
-    category: "Design",
-    description:
-      "Complete brand overhaul including identity design, a Figma UI component library, and design-system documentation for a high-growth clean-energy startup.",
-    tags: ["Figma", "Design Systems", "Branding", "UI/UX"],
-    color: "#14B8A6",
-    year: "2024",
+      "Our own business workspace: mail, chat, calendar, file storage and admin in one place, built and run by Tekktopia for Nigerian businesses.",
+    tags: ["React", "TypeScript", "PostgreSQL", "Cloud"],
+    color: "#3B82F6",
+    year: "Live",
   },
 ];
+
+const OTHER_CLIENTS = ["Top-Zest Professionals", "Szndpay", "Jide Onasile & Co"];
 
 export default function ProjectsPage() {
   const { theme } = useTheme();
@@ -243,7 +224,7 @@ export default function ProjectsPage() {
               }}
             >
               A selection of the products, platforms, and solutions we&apos;ve
-              built for clients across Africa, Europe, and beyond.
+              built for clients in Nigeria, Canada and beyond.
             </p>
           </div>
         </section>
@@ -296,7 +277,7 @@ export default function ProjectsPage() {
         <section style={{ paddingBottom: 96 }}>
           <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12">
             {filtered.length > 0 ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {filtered.map((project) => (
                   <ProjectCard key={project.id} project={project} />
                 ))}
@@ -310,6 +291,19 @@ export default function ProjectsPage() {
                 </p>
               </div>
             )}
+
+            <p
+              className="mt-14 text-center"
+              style={{ fontSize: 14, lineHeight: 1.8, color: isLight ? "rgba(15,23,42,0.6)" : "rgba(255,255,255,0.55)" }}
+            >
+              We also work with{" "}
+              {OTHER_CLIENTS.map((name, i) => (
+                <span key={name}>
+                  <span style={{ color: isLight ? "#0F172A" : "#fff", fontWeight: 500 }}>{name}</span>
+                  {i < OTHER_CLIENTS.length - 2 ? ", " : i === OTHER_CLIENTS.length - 2 ? " and " : "."}
+                </span>
+              ))}
+            </p>
           </div>
         </section>
       </main>

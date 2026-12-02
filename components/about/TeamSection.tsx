@@ -84,7 +84,7 @@ export default function TeamSection() {
           </h2>
           <p className="tm-sub mt-5 mx-auto max-w-lg"
             style={{ fontSize: "clamp(13px,1.4vw,15px)", color: isLight ? "rgba(15,23,42,0.48)" : "rgba(255,255,255,0.48)", lineHeight: 1.8, fontWeight: 300 }}>
-            A focused, battle-tested team of engineers, designers, and strategists — each one hand-picked for their craft and their character.
+            A small, experienced team of engineers, designers, and strategists — each one hand-picked for their craft and their character.
           </p>
         </div>
 

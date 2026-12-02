@@ -1,28 +1,20 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import {
   AboutHero,
   MissionSection,
   StatsSection,
-  TimelineSection,
   TeamSection,
   ValuesSection,
 } from "@/components/about";
 import { CTABanner } from "@/components/home";
 
-export const metadata: Metadata = {
-  title: "About Us | Tekktopia",
+export const metadata: Metadata = pageMetadata({
+  title: "About Us — Lagos-Based Technology Company",
   description:
-    "Learn about Tekktopia — our story, mission, team, and the values that drive everything we build. A Lagos-based full-stack technology company serving clients globally.",
-  alternates: {
-    canonical: "https://tekktopialtd.com/about",
-  },
-  openGraph: {
-    title: "About Tekktopia | Who We Are",
-    description:
-      "From a bold idea in Lagos to a globally trusted tech partner — discover the story, people, and principles behind Tekktopia.",
-    url: "https://tekktopialtd.com/about",
-  },
-};
+    "Tekktopia is a technology company founded in Lagos, Nigeria in 2024. Meet the team, our story and the values behind the software and IT services we deliver to businesses in Nigeria, the UK and Canada.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (
@@ -30,7 +22,6 @@ export default function AboutPage() {
       <AboutHero />
       <MissionSection />
       <StatsSection />
-      <TimelineSection />
       <TeamSection />
       <ValuesSection />
       <CTABanner />

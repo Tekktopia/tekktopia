@@ -65,13 +65,13 @@ const SERVICES: Service[] = [
   },
   {
     num: "07", icon: Smartphone,  name: "Mobile & Web Dev",
-    desc: "Cross-platform mobile apps and blazing-fast web experiences built for performance on every screen.",
+    desc: "Mobile apps for iOS and Android, and fast websites that work well on any screen.",
     tags: ["React Native", "Flutter", "Swift", "Kotlin", "PWA"],
     href: "/services/mobile-web-development", color: "#EC4899", glow: "rgba(236,72,153,0.18)",
   },
   {
     num: "08", icon: Palette,     name: "Product Design",
-    desc: "UX research, UI design, and design systems that users love. Pixel-perfect Figma handoffs and design tokens.",
+    desc: "UX research, UI design and design systems, handed over as detailed Figma files.",
     tags: ["Figma", "UX Research", "Design System", "Prototyping"],
     href: "/services/product-design",       color: "#FB923C", glow: "rgba(251,146,60,0.18)",
   },
@@ -91,7 +91,7 @@ const SERVICES: Service[] = [
 
 const VISIBLE = 6;
 
-function ServiceCard({ svc, index, isLight }: { svc: Service; index: number; isLight: boolean }) {
+function ServiceCard({ svc, isLight }: { svc: Service; index: number; isLight: boolean }) {
   const cardRef = useRef<HTMLDivElement>(null);
   const Icon = svc.icon;
 

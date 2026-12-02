@@ -191,7 +191,7 @@ export default function CareersPage() {
                   {
                     Icon: Globe,
                     title: "Pan-African mission",
-                    body: "We're building world-class technology for African businesses. Every line of code moves that mission forward.",
+                    body: "We build software and IT systems for African businesses. Every line of code moves that mission forward.",
                     color: "#10B981",
                   },
                   {

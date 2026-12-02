@@ -26,9 +26,9 @@ const LINES: { word: string; color: string; hoverColor: string }[][] = [
 ];
 
 const STATS = [
-  { value: "2022", label: "Year Founded",     sub: "Lagos, Nigeria"      },
-  { value: "50+",  label: "Clients Served",   sub: "Across 3 continents" },
-  { value: "2+",   label: "Projects Shipped", sub: "Delivered on time"   },
+  { value: "2024", label: "Year Founded",     sub: "Lagos, Nigeria"      },
+  { value: "10+",  label: "Clients Served",   sub: "Nigeria, UK & Canada" },
+  { value: "15+",  label: "Projects Shipped", sub: "Delivered on time"   },
   { value: "99%",  label: "Uptime SLA",       sub: "Always-on support"   },
 ];
 
@@ -40,45 +40,13 @@ export default function AboutHero() {
   const spotlightRef = useRef<HTMLDivElement>(null);
   const wordGlitchMap = useRef<Map<HTMLElement, gsap.core.Timeline>>(new Map());
 
-  // ── VHS glitch on enter ───────────────────────────────────────────────────
   const handleWordEnter = (
     e: React.MouseEvent<HTMLSpanElement>,
     hoverColor: string,
   ) => {
     const el = e.currentTarget;
     gsap.killTweensOf(el);
-    wordGlitchMap.current.get(el)?.kill();
-
-    el.style.fontStyle = "italic";
     gsap.to(el, { color: hoverColor, duration: 0.35, ease: "power2.out" });
-
-    const tl = gsap.timeline({ repeat: -1, repeatDelay: 1.0 + Math.random() * 1.8 });
-    tl.to(el, {
-        x: -5, skewX: -6,
-        filter: "brightness(1.7) contrast(1.3)",
-        textShadow: "5px 0 rgba(255,40,40,0.9), -5px 0 rgba(0,220,255,0.9)",
-        opacity: 0.75, duration: 0.04, ease: "none",
-      })
-      .to(el, {
-        x: 6, skewX: 4,
-        filter: "brightness(0.6) contrast(1.8)",
-        textShadow: "-4px 0 rgba(255,40,40,0.95), 4px 0 rgba(0,220,255,0.95)",
-        opacity: 1, duration: 0.04, ease: "none",
-      })
-      .to(el, {
-        x: -3, skewX: -2,
-        filter: "brightness(1.3)",
-        textShadow: "2px 0 rgba(255,40,40,0.55), -2px 0 rgba(0,220,255,0.55)",
-        opacity: 0.88, duration: 0.05, ease: "none",
-      })
-      .to(el, {
-        x: 0, skewX: 0,
-        filter: "brightness(1) contrast(1)",
-        textShadow: "0px 0px 0px rgba(0,0,0,0)",
-        opacity: 1, duration: 0.2, ease: "power2.out",
-      });
-
-    wordGlitchMap.current.set(el, tl);
   };
 
   // ── Restore original colour on leave ─────────────────────────────────────
@@ -216,11 +184,11 @@ export default function AboutHero() {
             border: isLight ? "1px solid rgba(37,99,235,0.28)" : "1px solid rgba(249,115,22,0.28)", }}>
           <span style={{ width: 6, height: 6, borderRadius: "50%", background: isLight ? "#2563EB" : "#F97316", boxShadow: "0 0 8px #F97316", animation: "ahPulse 2s infinite", display: "inline-block", flexShrink: 0 }} />
           <span style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.3em", color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)", }}>
-            Our Story · Est. 2022
+            Our Story · Est. 2024
           </span>
         </div>
 
-        {/* ── Headline — 2 lines, VHS glitch on hover ── */}
+        {/* ── Headline — 2 lines, colour change on hover ── */}
         <h1
           className="font-display font-black uppercase mb-9 select-none"
           style={{ fontSize: "clamp(46px,8.5vw,118px)", lineHeight: 0.9, letterSpacing: "-0.04em" }}

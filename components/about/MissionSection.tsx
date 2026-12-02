@@ -124,11 +124,11 @@ export default function MissionSection() {
           <div className="flex flex-col gap-4">
             <p className="ms-body"
               style={{ fontSize: "clamp(14px,1.45vw,16px)", color: isLight ? "rgba(15, 23, 42, 0.68)" : "rgba(255,255,255,0.68)", fontWeight: 300, lineHeight: 1.85 }}>
-              Tekktopia was born from a simple belief: African businesses deserve world-class technology partners — not vendors who over-promise and under-deliver, but a team that owns every outcome alongside them.
+              Tekktopia was born from a simple belief: African businesses deserve technology partners who do what they say, not vendors who over-promise and under-deliver, but a team that owns every outcome alongside them.
             </p>
             <p className="ms-body"
               style={{ fontSize: "clamp(14px,1.45vw,16px)", color: isLight ? "rgba(15, 23, 42, 0.48)" : "rgba(255,255,255,0.48)", fontWeight: 300, lineHeight: 1.85 }}>
-              From Lagos, we've grown into a full-stack tech firm trusted by companies across Nigeria, Canada, and beyond — delivering software, infrastructure, cybersecurity, and strategy that actually works.
+              From Lagos, we&apos;ve grown into a full-stack tech firm trusted by companies across Nigeria, Canada, and beyond — delivering software, infrastructure, cybersecurity and IT strategy.
             </p>
           </div>
         </div>
@@ -174,14 +174,14 @@ export default function MissionSection() {
               color: "#F97316",
               glow: isLight ? "rgba(15, 23, 42, 0.18)" : "rgba(249,115,22,0.16)",
               label: "Our Mission",
-              text: "To empower African businesses with reliable, secure, and scalable technology — delivering end-to-end solutions that remove friction, accelerate growth, and create lasting digital advantage.",
+              text: "To give African businesses reliable, secure, and scalable technology — delivering end-to-end solutions that remove friction, accelerate growth, and create lasting digital advantage.",
             },
             {
               Icon: Eye,
               color: "#3B82F6",
               glow: isLight ? "rgba(15, 23, 42, 0.18)" : "rgba(59,130,246,0.16)",
               label: "Our Vision",
-              text: "A future where every African business — from ambitious startup to established enterprise — has access to the same world-class technology that powers global industry leaders.",
+              text: "A future where every African business — from ambitious startup to established enterprise — has access to the same quality of technology that large international companies use.",
             },
           ].map(({ Icon, color, glow, label, text }) => (
             <div key={label} className="ms-card relative p-7 rounded-2xl overflow-hidden"

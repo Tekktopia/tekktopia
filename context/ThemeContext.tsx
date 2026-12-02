@@ -26,14 +26,13 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>("dark");
 
+  // Read the saved theme after hydration. Reading it during render would make the
+  // server and client HTML differ, so this one setState-in-effect is deliberate.
   useEffect(() => {
     const saved = localStorage.getItem("theme") as Theme | null;
-    if (saved) {
-      setTheme(saved);
-      return;
-    }
     const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    setTheme(prefersDark ? "dark" : "light");
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setTheme(saved ?? (prefersDark ? "dark" : "light"));
   }, []);
 
   // Apply theme to document root whenever it changes

@@ -203,7 +203,7 @@ export default function CookiesPage() {
       eyebrow="Legal"
       title={["Cookie", "Policy."]}
       lastUpdated="1 May 2025"
-      intro="This Cookie Policy explains what cookies are, how Tekktopia Limited uses cookies on the tekktopialtd.com website, and the choices you have regarding their use. This policy should be read alongside our Privacy Policy, which provides broader context about how we handle personal data."
+      intro="This Cookie Policy explains what cookies are, how Tekktopia Limited uses cookies on the tekktopia.com website, and the choices you have regarding their use. This policy should be read alongside our Privacy Policy, which provides broader context about how we handle personal data."
       sections={sections}
     />
   );

@@ -67,25 +67,18 @@ export default function Navigation() {
   const closeTimer  = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const [menuOpen,            setMenuOpen]            = useState(false);
-  const [scrolled,            setScrolled]            = useState(false);
   const [servicesOpen,        setServicesOpen]        = useState(false);
   const [mobileServicesOpen,  setMobileServicesOpen]  = useState(false);
 
   const { theme, toggleTheme } = useTheme();
 
   const [mounted, setMounted] = useState(false);
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- client-only flag after hydration
   useEffect(() => { setMounted(true); }, []);
 
   const isLight = theme === "light";
 
   const pathname = usePathname();
-
-  // ── Scroll detection ──────────────────────────────────────────────────────
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   // ── Lock body scroll when mobile menu is open ─────────────────────────────
   useEffect(() => {
@@ -93,11 +86,13 @@ export default function Navigation() {
     return () => { document.body.style.overflow = ""; };
   }, [menuOpen]);
 
-  // ── Close everything on route change ─────────────────────────────────────
-  useEffect(() => {
+  // ── Close everything on route change (adjust state during render) ─────────
+  const [lastPath, setLastPath] = useState(pathname);
+  if (pathname !== lastPath) {
+    setLastPath(pathname);
     setMenuOpen(false);
     setServicesOpen(false);
-  }, [pathname]);
+  }
 
   // ── Entry animation ───────────────────────────────────────────────────────
   useGSAP(() => {

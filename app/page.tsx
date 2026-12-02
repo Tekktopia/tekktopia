@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import {
   HeroSection,
   NetworkGlobe,
@@ -9,20 +10,14 @@ import {
   CTABanner,
 } from "@/components/home";
 
-export const metadata: Metadata = {
-  title: "IT Support, Software Development & Tech Solutions",
+const base = pageMetadata({
+  title: "Tekktopia | Tech Company in Lagos, Nigeria — Software, IT Support & Cloud",
   description:
-    "Tekktopia delivers expert IT support, custom software development, cybersecurity, cloud computing, and data analytics services. Book a free consultation today.",
-  alternates: {
-    canonical: "https://tekktopialtd.com",
-  },
-  openGraph: {
-    title: "Tekktopia | IT Support, Software Development & Tech Solutions",
-    description:
-      "End-to-end tech services for startups and enterprises — IT support, software development, cybersecurity, cloud computing, and more.",
-    url: "https://tekktopialtd.com",
-  },
-};
+    "Tekktopia is a technology company in Lagos, Nigeria. Custom software, web and mobile apps, managed IT support, cybersecurity, cloud and Microsoft 365 for Nigerian businesses. Book a free consultation.",
+  path: "/",
+});
+
+export const metadata: Metadata = { ...base, title: { absolute: "Tekktopia | Tech Company in Lagos, Nigeria — Software, IT Support & Cloud" } };
 
 export default function HomePage() {
   return (

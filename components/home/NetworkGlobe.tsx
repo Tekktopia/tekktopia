@@ -85,6 +85,10 @@ function project(lat: number, lng: number, r: number, rx: number, ry: number) {
   return rotatePoint(p.x, p.y, p.z, rx, ry);
 }
 
+// Lagos sits at y = -1.512. Start a little to the left of that so, as the globe
+// spins, Lagos drifts through the centre right when the section scrolls into view.
+const START_ROTATION = { x: 0.115, y: -1.512 - 0.25 };
+
 function hexA(hex: string, a: number) {
   return hex + Math.round(Math.max(0, Math.min(1, a)) * 255).toString(16).padStart(2, "0");
 }
@@ -103,7 +107,8 @@ export default function NetworkGlobe() {
   const countElRef = useRef<HTMLSpanElement>(null);
   const logoRef    = useRef<HTMLImageElement | null>(null);
 
-  const rotation  = useRef({ x: 0.115, y: -1.512 });
+  const rotation  = useRef({ ...START_ROTATION });
+  const inView    = useRef(false);
   const drag      = useRef({ active: false, lastX: 0, lastY: 0 });
   const autoSpin  = useRef(true);
   const spinTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -143,7 +148,7 @@ export default function NetworkGlobe() {
 
       ctx.clearRect(0, 0, W, H);
 
-      if (autoSpin.current && !drag.current.active) rotation.current.y += 0.0011;
+      if (inView.current && autoSpin.current && !drag.current.active) rotation.current.y += 0.0011;
       const rx = rotation.current.x, ry = rotation.current.y;
 
       // ── Sphere ──────────────────────────────────────────────────────────────
@@ -186,7 +191,7 @@ export default function NetworkGlobe() {
         for (let lg = -180; lg <= 180; lg += 2) {
           const rp = project(lat, lg, r, rx, ry);
           if (rp.z < 0) { mv = true; continue; }
-          mv ? ctx.moveTo(cx + rp.x, cy - rp.y) : ctx.lineTo(cx + rp.x, cy - rp.y);
+          if (mv) ctx.moveTo(cx + rp.x, cy - rp.y); else ctx.lineTo(cx + rp.x, cy - rp.y);
           mv = false;
         }
         ctx.strokeStyle = lat === 0 ? "rgba(59,130,246,0.22)" : "rgba(59,130,246,0.08)";
@@ -197,7 +202,7 @@ export default function NetworkGlobe() {
         for (let lat = -90; lat <= 90; lat += 2) {
           const rp = project(lat, lg, r, rx, ry);
           if (rp.z < 0) { mv = true; continue; }
-          mv ? ctx.moveTo(cx + rp.x, cy - rp.y) : ctx.lineTo(cx + rp.x, cy - rp.y);
+          if (mv) ctx.moveTo(cx + rp.x, cy - rp.y); else ctx.lineTo(cx + rp.x, cy - rp.y);
           mv = false;
         }
         ctx.strokeStyle = lg === 0 ? "rgba(59,130,246,0.22)" : "rgba(59,130,246,0.08)";
@@ -443,6 +448,21 @@ export default function NetworkGlobe() {
       }
     );
 
+    // ── Only spin while visible, and start from Lagos each time it comes into view
+    const showLagos = () => {
+      rotation.current = { ...START_ROTATION };
+      inView.current = true;
+    };
+    const spinTrigger = ScrollTrigger.create({
+      trigger: sectionRef.current,
+      start: "top 85%",
+      end:   "bottom 15%",
+      onEnter:     showLagos,
+      onEnterBack: showLagos,
+      onLeave:     () => { inView.current = false; },
+      onLeaveBack: () => { inView.current = false; },
+    });
+
     // ── Hide nav while globe fills the screen
     const navTrigger = ScrollTrigger.create({
       trigger: sectionRef.current,
@@ -465,6 +485,7 @@ export default function NetworkGlobe() {
       window.removeEventListener("touchend", onTouchEnd);
       if (spinTimer.current) clearTimeout(spinTimer.current);
       navTrigger.kill();
+      spinTrigger.kill();
       gsap.set("header", { yPercent: 0 });
     };
   }, []);

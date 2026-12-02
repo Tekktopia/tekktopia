@@ -1,17 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import ServicesPage from "@/components/services/ServicesPage";
 
-export const metadata: Metadata = {
-  title: "Our Services | Tekktopia",
+export const metadata: Metadata = pageMetadata({
+  title: "IT & Software Services in Lagos, Nigeria",
   description:
-    "From software development and cybersecurity to cloud computing, AI, and IT support — explore Tekktopia full range of technology services.",
-  alternates: { canonical: "https://tekktopialtd.com/services" },
-  openGraph: {
-    title: "Services | Tekktopia",
-    description: "End-to-end technology services for startups and enterprises across Africa and beyond.",
-    url: "https://tekktopialtd.com/services",
-  },
-};
+    "Software development, IT support, cybersecurity, cloud computing, Microsoft 365, data analytics, product design and IT consultancy from Tekktopia, a tech company in Lagos, Nigeria.",
+  path: "/services",
+});
 
 export default function Page() {
   return <ServicesPage />;

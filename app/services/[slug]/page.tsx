@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import SERVICES, { getServiceBySlug } from "@/lib/services-data";
 import ServicePageTemplate from "@/components/services/ServicePageTemplate";
+import { pageMetadata, serviceJsonLd, jsonLdString, LOCAL_KEYWORDS } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -13,21 +14,31 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const svc = getServiceBySlug(slug);
   if (!svc) return {};
-  return {
-    title: `${svc.name} | Tekktopia`,
-    description: svc.desc,
-    alternates: { canonical: `https://tekktopialtd.com/services/${svc.slug}` },
-    openGraph: {
-      title: `${svc.name} | Tekktopia`,
-      description: svc.desc,
-      url: `https://tekktopialtd.com/services/${svc.slug}`,
-    },
-  };
+  return pageMetadata({
+    title: `${svc.name} in Lagos, Nigeria`,
+    description: `${svc.desc} Delivered by Tekktopia, a technology company in Lagos, Nigeria.`,
+    path: `/services/${svc.slug}`,
+    keywords: [
+      `${svc.name} Lagos`,
+      `${svc.name} Nigeria`,
+      `${svc.name} company in Lagos`,
+      ...svc.tags,
+      ...LOCAL_KEYWORDS,
+    ],
+  });
 }
 
 export default async function ServicePage({ params }: Props) {
   const { slug } = await params;
   const svc = getServiceBySlug(slug);
   if (!svc) notFound();
-  return <ServicePageTemplate slug={slug} />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(serviceJsonLd(svc.slug, svc.name, `${svc.desc} ${svc.overview}`)) }}
+      />
+      <ServicePageTemplate slug={slug} />
+    </>
+  );
 }

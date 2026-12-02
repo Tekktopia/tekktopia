@@ -1,20 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import CookiesPage from "@/components/legal/CookiesPage";
 
-export const metadata: Metadata = {
-  title: "Cookie Policy | Tekktopia",
+export const metadata: Metadata = pageMetadata({
+  title: "Cookie Policy",
   description:
-    "Learn how Tekktopia uses cookies on our website — what types we use, why, and how you can manage or disable them.",
-  alternates: {
-    canonical: "https://tekktopialtd.com/cookies",
-  },
-  openGraph: {
-    title: "Cookie Policy | Tekktopia",
-    description:
-      "Understand how Tekktopia uses cookies and how to manage your cookie preferences.",
-    url: "https://tekktopialtd.com/cookies",
-  },
-};
+    "How Tekktopia uses cookies on this website and how you can manage them.",
+  path: "/cookies",
+  keywords: [],
+});
 
 export default function Page() {
   return <CookiesPage />;
