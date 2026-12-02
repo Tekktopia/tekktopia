@@ -362,7 +362,7 @@ export default function Footer() {
               }}
             >
               <MapPin style={{ width: 14, height: 14, flexShrink: 0, marginTop: 2 }} strokeWidth={1.8} />
-              43 Baale Street, Igbo-Efon, Lagos, Nigeria
+              Lekki, Lagos, Nigeria
             </address>
           </div>
 
@@ -623,7 +623,7 @@ export default function Footer() {
                 fontFamily: "monospace",
               }}
             >
-              Registered in Lagos, Nigeria.
+              Registered in Nigeria, RC 7466800.
             </p> */}
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-2">

@@ -72,7 +72,7 @@ export const FAQ_ITEMS = [
       },
       {
         q: "Are you GDPR compliant?",
-        a: "Yes. Tekktopia Limited is registered in Nigeria, with its head office in Lagos. We handle personal data in line with the Nigeria Data Protection Act 2023, and follow the GDPR when we work with clients in the UK and EU. When we act as a data processor on your behalf, we are happy to enter into a Data Processing Agreement.",
+        a: "Yes. Tekktopia Limited is registered in Nigeria with the Corporate Affairs Commission (RC 7466800), with its head office in Lagos. We handle personal data in line with the Nigeria Data Protection Act 2023, and follow the GDPR when we work with clients in the UK and EU. When we act as a data processor on your behalf, we are happy to enter into a Data Processing Agreement.",
       },
       {
         q: "Do you offer cybersecurity services?",

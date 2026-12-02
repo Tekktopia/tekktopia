@@ -10,12 +10,12 @@ export const BUSINESS = {
   email: "info@tekktopia.com",
   phone: "+2348105963769",
   phoneDisplay: "+234 810 596 3769",
-  street: "43 Baale Street, Igbo-Efon",
   city: "Lagos",
-  addressDisplay: "43 Baale Street, Igbo-Efon, Lagos, Nigeria",
+  addressDisplay: "Lekki, Lagos, Nigeria",
   region: "Lagos State",
   country: "NG",
-  foundingDate: "2024",
+  foundingDate: "2024-04-25",
+  rcNumber: "7466800",
   sameAs: [
     "https://www.linkedin.com/company/tekktopia/",
     "https://x.com/tekktopialtd/",
@@ -93,8 +93,7 @@ const ORG_ID = `${SITE_URL}/#organization`;
 
 const address = {
   "@type": "PostalAddress",
-  streetAddress: BUSINESS.street,
-  addressLocality: BUSINESS.city,
+  addressLocality: "Lekki",
   addressRegion: BUSINESS.region,
   addressCountry: BUSINESS.country,
 };
@@ -108,6 +107,12 @@ export const siteJsonLd = {
       "@id": ORG_ID,
       name: BUSINESS.name,
       alternateName: BUSINESS.shortName,
+      legalName: BUSINESS.name,
+      identifier: {
+        "@type": "PropertyValue",
+        propertyID: "CAC RC Number (Nigeria)",
+        value: BUSINESS.rcNumber,
+      },
       url: SITE_URL,
       logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
       image: `${SITE_URL}/logo.png`,

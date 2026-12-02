@@ -34,9 +34,9 @@ const CONTACT_INFO = [
   },
   {
     icon: MapPin,
-    label: "Find us",
-    value: "43 Baale Street, Igbo-Efon, Lagos",
-    href: "https://www.google.com/maps/search/?api=1&query=43+Baale+Street+Igbo-Efon+Lagos+Nigeria",
+    label: "Based in",
+    value: "Lekki, Lagos, Nigeria",
+    href: "https://www.google.com/maps/search/?api=1&query=Lekki+Lagos+Nigeria",
     color: "#F97316",
   },
   {
