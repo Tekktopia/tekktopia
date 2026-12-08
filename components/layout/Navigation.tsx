@@ -83,9 +83,15 @@ export default function Navigation() {
   const pathname = usePathname();
 
   // ── Lock body scroll when mobile menu is open ─────────────────────────────
+  // iPhone Safari ignores overflow:hidden on <body> alone, so lock <html> too.
   useEffect(() => {
-    document.body.style.overflow = menuOpen ? "hidden" : "";
-    return () => { document.body.style.overflow = ""; };
+    const value = menuOpen ? "hidden" : "";
+    document.body.style.overflow = value;
+    document.documentElement.style.overflow = value;
+    return () => {
+      document.body.style.overflow = "";
+      document.documentElement.style.overflow = "";
+    };
   }, [menuOpen]);
 
   // ── Close everything on route change (adjust state during render) ─────────
@@ -494,6 +500,12 @@ export default function Navigation() {
             ref={mobileRef}
             className="md:hidden fixed top-17 left-0 right-0 z-50"
             style={{
+              // Scroll inside the menu when it is taller than the screen (Services open),
+              // instead of scrolling the page behind it.
+              maxHeight: "calc(100dvh - 68px)",
+              overflowY: "auto",
+              overscrollBehavior: "contain",
+              WebkitOverflowScrolling: "touch",
               background: isLight ? "#F8FAFC" : "#04080F",
               borderBottom: isLight ? "1px solid #E2E8F0" : "none",
               boxShadow: "none",
