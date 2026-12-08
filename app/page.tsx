@@ -13,7 +13,7 @@ import {
 const base = pageMetadata({
   title: "Tekktopia | Tech Company in Lagos, Nigeria — Software, IT Support & Cloud",
   description:
-    "Tekktopia is a technology company in Lagos, Nigeria. Custom software, web and mobile apps, managed IT support, cybersecurity, cloud and Microsoft 365 for Nigerian businesses. Book a free consultation.",
+    "Tekktopia is a tech company in Lagos, Nigeria: custom software, web and mobile apps, managed IT support, cybersecurity, cloud and Microsoft 365.",
   path: "/",
 });
 

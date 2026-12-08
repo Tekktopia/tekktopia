@@ -5,7 +5,7 @@ import ProjectsPage from "@/components/projects/ProjectsPage";
 export const metadata: Metadata = pageMetadata({
   title: "Projects — Software Built in Lagos, Nigeria",
   description:
-    "Projects delivered by Tekktopia, a Lagos software and IT company: e-commerce platforms, fintech apps, cloud migrations and AI solutions for clients in Nigeria, Africa and Europe.",
+    "Real projects by Tekktopia, a Lagos software and IT company: web apps, booking platforms, websites and business tools for clients in Nigeria and Canada.",
   path: "/projects",
 });
 

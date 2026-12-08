@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!svc) return {};
   return pageMetadata({
     title: `${svc.name} in Lagos, Nigeria`,
-    description: `${svc.desc} Delivered by Tekktopia, a technology company in Lagos, Nigeria.`,
+    description: `${svc.desc} From Tekktopia in Lagos, Nigeria.`,
     path: `/services/${svc.slug}`,
     keywords: [
       `${svc.name} Lagos`,

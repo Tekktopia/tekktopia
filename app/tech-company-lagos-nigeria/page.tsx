@@ -9,7 +9,7 @@ const PATH = "/tech-company-lagos-nigeria";
 export const metadata: Metadata = pageMetadata({
   title: "Tech Company in Lagos, Nigeria — IT & Software Firm",
   description:
-    "Looking for a tech company in Lagos or an IT firm in Nigeria? Tekktopia builds software, web and mobile apps and provides managed IT support, cybersecurity, cloud and Microsoft 365 for Nigerian businesses.",
+    "Looking for a tech company in Lagos or an IT firm in Nigeria? Tekktopia builds software and apps and provides IT support, cybersecurity and cloud.",
   path: PATH,
 });
 
