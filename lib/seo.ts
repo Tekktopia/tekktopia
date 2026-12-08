@@ -121,7 +121,7 @@ export const siteJsonLd = {
       logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
       image: `${SITE_URL}/logo.png`,
       description:
-        "Tekktopia is a technology company in Lagos, Nigeria providing software development, IT support, cybersecurity, cloud computing, Microsoft 365, data analytics and IT consultancy to businesses in Nigeria and abroad.",
+        "Tekktopia is a technology company and Microsoft partner in Lagos, Nigeria providing software development, IT support, cybersecurity, cloud computing, Microsoft 365, data analytics and IT consultancy to businesses in Nigeria and abroad.",
       email: BUSINESS.email,
       telephone: BUSINESS.phone,
       foundingDate: BUSINESS.foundingDate,

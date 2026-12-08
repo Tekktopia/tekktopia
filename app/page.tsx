@@ -9,11 +9,12 @@ import {
   ProcessSection,
   CTABanner,
 } from "@/components/home";
+import ProductsSection from "@/components/home/ProductsSection";
 
 const base = pageMetadata({
   title: "Tekktopia | Tech Company in Lagos, Nigeria — Software, IT Support & Cloud",
   description:
-    "Tekktopia is a tech company in Lagos, Nigeria: custom software, web and mobile apps, managed IT support, cybersecurity, cloud and Microsoft 365.",
+    "Tekktopia is a tech company and Microsoft partner in Lagos, Nigeria: custom software, web and mobile apps, IT support, cybersecurity, cloud and Microsoft 365.",
   path: "/",
 });
 
@@ -28,6 +29,7 @@ export default function HomePage() {
       </div>
       <NetworkGlobe />
       <ServicesGrid />
+      <ProductsSection />
       <WhySection />
       <ProcessSection />
       <CTABanner />

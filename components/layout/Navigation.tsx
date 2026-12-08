@@ -13,6 +13,7 @@ const NAV_LINKS = [
   { name: "Home",     href: "/"         },
   { name: "About",    href: "/about"    },
   { name: "Services", href: "/services", hasDropdown: true },
+  { name: "Products", href: "/products" },
   { name: "Projects", href: "/projects" },
   { name: "Careers",  href: "/careers"  },
   { name: "Our Team", href: "/team"     },

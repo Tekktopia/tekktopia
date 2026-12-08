@@ -22,31 +22,31 @@ type Step = {
 
 const STEPS: Step[] = [
   {
-    num: "01", icon: Search, color: "#3B82F6", glow: "rgba(59,130,246,0.18)",
+    num: "01", icon: Search, color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Discovery & Strategy",
     body: "We map your business goals, current systems, and full scope before a single line of code is written. A dedicated strategist owns this phase end to end.",
     tags: ["Workshop", "Audit", "Roadmap"],
   },
   {
-    num: "02", icon: PenTool, color: "#8B5CF6", glow: "rgba(139,92,246,0.18)",
+    num: "02", icon: PenTool, color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Design & Architecture",
     body: "UX flows, system design, and tech stack decisions built for scalability and performance. Detailed Figma designs the developers can build from directly.",
     tags: ["UX Design", "System Design", "Tech Stack"],
   },
   {
-    num: "03", icon: Code2, color: "#10B981", glow: "rgba(16,185,129,0.18)",
+    num: "03", icon: Code2, color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Agile Development",
     body: "Two-week sprints with continuous demos. You're always in the loop — no black boxes, no surprises. Iterative, testable, visible progress every step of the way.",
     tags: ["Sprints", "CI/CD", "Code Review"],
   },
   {
-    num: "04", icon: ShieldCheck, color: "#EF4444", glow: "rgba(239,68,68,0.18)",
+    num: "04", icon: ShieldCheck, color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Testing & Security",
     body: "Rigorous QA, automated test suites, and penetration testing ensure your product is rock-solid and secure before it ever touches production.",
     tags: ["QA", "Pen Testing", "Performance"],
   },
   {
-    num: "05", icon: Rocket, color: "#F97316", glow: "rgba(249,115,22,0.18)",
+    num: "05", icon: Rocket, color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Launch & Ongoing Support",
     body: "Deployment, monitoring setup, and 24/7 managed support. Your success doesn't end at launch — it begins there. We stay on.",
     tags: ["Deployment", "Monitoring", "24/7 Support"],

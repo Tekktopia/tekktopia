@@ -11,32 +11,32 @@ gsap.registerPlugin(ScrollTrigger);
 
 const VALUES = [
   {
-    num: "01", icon: Zap,        color: "#F97316", glow: "rgba(249,115,22,0.18)",
+    num: "01", icon: Zap,        color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Velocity",
     body:  "Speed is a feature. We move fast, iterate quickly, and deliver results in days — not months — without sacrificing quality.",
   },
   {
-    num: "02", icon: Shield,     color: "#EF4444", glow: "rgba(239,68,68,0.18)",
+    num: "02", icon: Shield,     color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Integrity",
     body:  "We say what we'll do and we do what we say. No hidden agendas, no inflated estimates, no cutting corners.",
   },
   {
-    num: "03", icon: Users,      color: "#3B82F6", glow: "rgba(59,130,246,0.18)",
+    num: "03", icon: Users,      color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Partnership",
     body:  "Your problem is our problem. We embed ourselves in your goals and treat every engagement as if the outcome is our own.",
   },
   {
-    num: "04", icon: TrendingUp, color: "#10B981", glow: "rgba(16,185,129,0.18)",
+    num: "04", icon: TrendingUp, color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Excellence",
     body:  "We hold ourselves to the highest standards — every line of code, every design decision, every support interaction.",
   },
   {
-    num: "05", icon: Lightbulb,  color: "#8B5CF6", glow: "rgba(139,92,246,0.18)",
+    num: "05", icon: Lightbulb,  color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Innovation",
     body:  "We stay curious, embrace new technologies, and challenge assumptions — because standing still is moving backwards.",
   },
   {
-    num: "06", icon: Heart,      color: "#EC4899", glow: "rgba(236,72,153,0.18)",
+    num: "06", icon: Heart,      color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Impact",
     body:  "Technology is a means, not an end. Every solution we build is measured by the real-world difference it makes for the people who use it.",
   },
@@ -114,7 +114,7 @@ export default function ValuesSection() {
 
       {/* Aurora */}
       <div aria-hidden className="absolute pointer-events-none" style={{ width: 800, height: 800, borderRadius: "50%", top: "-20%", left: "-12%", background: "radial-gradient(circle,rgba(249,115,22,0.1) 0%,transparent 65%)", filter: "blur(100px)" }} />
-      <div aria-hidden className="absolute pointer-events-none" style={{ width: 600, height: 600, borderRadius: "50%", bottom: "-15%", right: "-8%", background: "radial-gradient(circle,rgba(139,92,246,0.1) 0%,transparent 65%)", filter: "blur(90px)" }} />
+      <div aria-hidden className="absolute pointer-events-none" style={{ width: 600, height: 600, borderRadius: "50%", bottom: "-15%", right: "-8%", background: "radial-gradient(circle,rgba(59,130,246,0.1) 0%,transparent 65%)", filter: "blur(90px)" }} />
 
       <div className="relative max-w-7xl mx-auto px-5 sm:px-8 md:px-12">
 

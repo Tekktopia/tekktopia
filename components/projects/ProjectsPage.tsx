@@ -19,7 +19,7 @@ const PROJECTS = [
     description:
       "Rent tracking for a Lagos legal and property firm and its landlord clients: tenancy schedules, part payments, automatic email reminders, receipts, push alerts and a document drive. Self-hosted on the firm's own server.",
     tags: ["React", "Node.js", "PostgreSQL", "Docker"],
-    color: "#F59E0B",
+    color: "#F97316",
     year: "2026",
   },
   {
@@ -30,7 +30,7 @@ const PROJECTS = [
     description:
       "A property platform for guests and hosts, with listings, bookings, KYC checks, payments, messaging and an admin portal for the operations team.",
     tags: ["React", "TypeScript", "Supabase", "Tailwind"],
-    color: "#EF4444",
+    color: "#F97316",
     year: "Live",
   },
   {
@@ -41,7 +41,7 @@ const PROJECTS = [
     description:
       "A new website for a Canadian financial services firm: clear service pages, fast loading and easy contact for new clients.",
     tags: ["React", "TypeScript", "Vercel"],
-    color: "#10B981",
+    color: "#3B82F6",
     year: "2026",
   },
   {
@@ -50,8 +50,19 @@ const PROJECTS = [
     client: "Tekktopia",
     category: "Our Products",
     description:
-      "Our own business workspace: mail, chat, calendar, file storage and admin in one place, built and run by Tekktopia for Nigerian businesses.",
+      "Our customer support platform: one inbox for email, WhatsApp, portal and voice, with SLA monitoring and IT asset management. Live at topiadesk.com.",
     tags: ["React", "TypeScript", "PostgreSQL", "Cloud"],
+    color: "#3B82F6",
+    year: "Live",
+  },
+  {
+    id: 5,
+    title: "Schoolivio",
+    client: "Tekktopia",
+    category: "Our Products",
+    description:
+      "Our school management platform: admissions, fees, exams, results, timetable, attendance, school email, payroll and accounts in one workspace. Live at schoolivio.com.",
+    tags: ["React", "TypeScript", "PostgreSQL", "AI Assistant"],
     color: "#3B82F6",
     year: "Live",
   },

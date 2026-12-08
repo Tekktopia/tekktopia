@@ -13,6 +13,7 @@ const PAGES: { path: string; priority: number; changeFrequency: Freq }[] = [
   ...SERVICES.map(s => ({ path: `/services/${s.slug}`, priority: 0.85, changeFrequency: "monthly" as Freq })),
   { path: "/about",                      priority: 0.8,  changeFrequency: "monthly" },
   { path: "/contact",                    priority: 0.8,  changeFrequency: "monthly" },
+  { path: "/products",                   priority: 0.8,  changeFrequency: "monthly" },
   { path: "/projects",                   priority: 0.75, changeFrequency: "weekly"  },
   { path: "/projects/almond-gavel-rent-tracker", priority: 0.7, changeFrequency: "monthly" },
   { path: "/faq",                        priority: 0.7,  changeFrequency: "monthly" },

@@ -31,67 +31,67 @@ const SERVICES: Service[] = [
     num: "01", icon: Code2,      name: "Software Development",
     desc: "Custom web apps, APIs, and enterprise platforms engineered for scale. From zero-to-one MVPs to complex systems.",
     tags: ["React", "Next.js", "Node.js", "Python", "TypeScript"],
-    href: "/services/software-development", color: "#3B82F6", glow: "rgba(59,130,246,0.18)",
+    href: "/services/software-development", color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
   },
   {
     num: "02", icon: Cloud,      name: "Cloud Computing",
     desc: "Cloud migration, infrastructure design, and managed services on AWS, Azure & GCP. Kubernetes, Terraform, serverless.",
     tags: ["AWS", "Azure", "GCP", "Terraform", "Kubernetes"],
-    href: "/services/cloud-computing",      color: "#06B6D4", glow: "rgba(6,182,212,0.18)",
+    href: "/services/cloud-computing",      color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
   },
   {
     num: "03", icon: ShieldCheck, name: "Cybersecurity",
     desc: "Penetration testing, threat monitoring, and security architecture, plus compliance support for ISO 27001, SOC 2 and NDPR.",
     tags: ["Pen Testing", "SIEM", "Zero Trust", "SOC2", "ISO 27001"],
-    href: "/services/cybersecurity",        color: "#EF4444", glow: "rgba(239,68,68,0.18)",
+    href: "/services/cybersecurity",        color: "#F97316", glow: "rgba(249,115,22,0.10)",
   },
   {
     num: "04", icon: Cpu,         name: "AI & Emerging Tech",
     desc: "AI/ML integration, LLM-powered products, and IoT solutions that make emerging technology practical for your business.",
     tags: ["OpenAI", "LangChain", "IoT", "MLOps", "Blockchain"],
-    href: "/services/emerging-tech",        color: "#8B5CF6", glow: "rgba(139,92,246,0.18)",
+    href: "/services/emerging-tech",        color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
   },
   {
     num: "05", icon: BarChart3,   name: "Data Analytics",
     desc: "Turn raw data into business intelligence. BI dashboards, ML pipelines, and modern data engineering at scale.",
     tags: ["Power BI", "Python", "SQL", "dbt", "Machine Learning"],
-    href: "/services/data-analytics",       color: "#F97316", glow: "rgba(249,115,22,0.18)",
+    href: "/services/data-analytics",       color: "#F97316", glow: "rgba(249,115,22,0.10)",
   },
   {
     num: "06", icon: Server,      name: "IT Support & Helpdesk",
     desc: "24/7 managed IT support with guaranteed sub-1hr first-response SLA. Remote monitoring and on-site capability.",
     tags: ["24/7 SLA", "Remote Support", "On-site", "Infrastructure"],
-    href: "/services/it-support",           color: "#10B981", glow: "rgba(16,185,129,0.18)",
+    href: "/services/it-support",           color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
   },
   {
     num: "07", icon: Smartphone,  name: "Mobile & Web Dev",
     desc: "Mobile apps for iOS and Android, and fast websites that work well on any screen.",
     tags: ["React Native", "Flutter", "Swift", "Kotlin", "PWA"],
-    href: "/services/mobile-web-development", color: "#EC4899", glow: "rgba(236,72,153,0.18)",
+    href: "/services/mobile-web-development", color: "#F97316", glow: "rgba(249,115,22,0.10)",
   },
   {
     num: "08", icon: Palette,     name: "Product Design",
     desc: "UX research, UI design and design systems, handed over as detailed Figma files.",
     tags: ["Figma", "UX Research", "Design System", "Prototyping"],
-    href: "/services/product-design",       color: "#FB923C", glow: "rgba(251,146,60,0.18)",
+    href: "/services/product-design",       color: "#F97316", glow: "rgba(249,115,22,0.10)",
   },
   {
     num: "09", icon: LayoutGrid,  name: "M365 Provisioning",
-    desc: "Full Microsoft 365 licensing, migration, and management. Teams, SharePoint, Exchange, Intune, and Entra ID.",
+    desc: "As a Microsoft partner: Microsoft 365 licensing, migration and management. Teams, SharePoint, Exchange, Intune and Entra ID.",
     tags: ["Microsoft 365", "Teams", "SharePoint", "Intune"],
-    href: "/services/m365",                 color: "#0EA5E9", glow: "rgba(14,165,233,0.18)",
+    href: "/services/m365",                 color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
   },
   {
     num: "10", icon: Lightbulb,   name: "IT Consultancy",
     desc: "Strategic tech advisory and digital transformation roadmaps. CTO-as-a-Service, tech audits, vendor selection.",
     tags: ["Strategy", "CTO-as-a-Service", "Digital Transformation"],
-    href: "/services/consultancy",          color: "#FBBF24", glow: "rgba(251,191,36,0.18)",
+    href: "/services/consultancy",          color: "#F97316", glow: "rgba(249,115,22,0.10)",
   },
   {
     num: "11", icon: Megaphone,   name: "Brand & Digital Marketing",
     desc: "Brand identity, SEO, email and content marketing, and social media management for businesses in Nigeria.",
     tags: ["Brand Identity", "SEO", "Social Media"],
-    href: "/services/digital-marketing",    color: "#E879F9", glow: "rgba(232,121,249,0.18)",
+    href: "/services/digital-marketing",    color: "#F97316", glow: "rgba(249,115,22,0.10)",
   },
 ];
 
@@ -263,7 +263,7 @@ export default function ServicesGrid() {
       {/* Aurora blobs */}
       <div aria-hidden className="absolute pointer-events-none" style={{ width:700, height:700, borderRadius:"50%", top:"-15%", right:"-8%", background:"radial-gradient(circle,rgba(37,99,235,0.13) 0%,transparent 68%)", filter:"blur(90px)" }} />
       <div aria-hidden className="absolute pointer-events-none" style={{ width:600, height:600, borderRadius:"50%", bottom:"-10%", left:"-5%", background:"radial-gradient(circle,rgba(249,115,22,0.1) 0%,transparent 68%)", filter:"blur(100px)" }} />
-      <div aria-hidden className="absolute pointer-events-none" style={{ width:400, height:400, borderRadius:"50%", top:"40%", left:"35%", background:"radial-gradient(circle,rgba(139,92,246,0.07) 0%,transparent 68%)", filter:"blur(80px)" }} />
+      <div aria-hidden className="absolute pointer-events-none" style={{ width:400, height:400, borderRadius:"50%", top:"40%", left:"35%", background:"radial-gradient(circle,rgba(59,130,246,0.07) 0%,transparent 68%)", filter:"blur(80px)" }} />
 
       {/* Top accent line */}
       <div aria-hidden style={{ position:"absolute", top:0, left:0, right:0, height:1, background:"linear-gradient(to right,transparent,rgba(249,115,22,0.5) 30%,rgba(37,99,235,0.5) 70%,transparent)" }} />

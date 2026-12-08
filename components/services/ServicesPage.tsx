@@ -89,9 +89,9 @@ export default function ServicesPage() {
             <div className="svp-sub flex items-center justify-center gap-4 mt-8 flex-wrap">
               {[
                 { label: "11 Services",         color: "#F97316" },
-                { label: "24/7 Support",         color: "#10B981" },
+                { label: "24/7 Support",         color: "#3B82F6" },
                 { label: "120+ Projects",        color: "#3B82F6" },
-                { label: "Lagos · Canada · UK",  color: "#8B5CF6" },
+                { label: "Lagos · Canada · UK",  color: "#3B82F6" },
               ].map(({ label, color }) => (
                 <div key={label} style={{
                   display: "flex", alignItems: "center", gap: 8, padding: "7px 16px", borderRadius: 99,

@@ -11,10 +11,10 @@ gsap.registerPlugin(ScrollTrigger);
 const STATS = [
   { value: "2024", label: "Year Founded",        suffix: "",  accent: "#F97316" },
   { value: "10",   label: "Clients Served",       suffix: "+", accent: "#3B82F6" },
-  { value: "15",   label: "Projects Delivered",   suffix: "+", accent: "#10B981" },
-  { value: "11",   label: "Services Offered",     suffix: "", accent: "#8B5CF6" },
-  { value: "99",   label: "Uptime SLA",           suffix: "%", accent: "#06B6D4" },
-  { value: "24",   label: "Support Hours",        suffix: "/7", accent: "#F59E0B" },
+  { value: "15",   label: "Projects Delivered",   suffix: "+", accent: "#3B82F6" },
+  { value: "11",   label: "Services Offered",     suffix: "", accent: "#3B82F6" },
+  { value: "99",   label: "Uptime SLA",           suffix: "%", accent: "#3B82F6" },
+  { value: "24",   label: "Support Hours",        suffix: "/7", accent: "#F97316" },
 ];
 
 export default function StatsSection() {

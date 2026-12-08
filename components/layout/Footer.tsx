@@ -508,6 +508,9 @@ export default function Footer() {
               <a href="https://www.topiadesk.com" target="_blank" rel="noopener noreferrer">TopiaDesk</a>
             </li>
             <li>
+              <a href="https://www.schoolivio.com" target="_blank" rel="noopener noreferrer">Schoolivio</a>
+            </li>
+            <li>
               <ComingSoonItem label="Apex POB" isLight={isLight} />
             </li>
           </ul>

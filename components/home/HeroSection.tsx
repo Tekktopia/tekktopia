@@ -627,7 +627,7 @@ export default function HeroSection() {
             <span className="relative inline-flex rounded-full w-1.5 h-1.5" style={{ background: isLight ? "#2563EB" : "#60A5FA" }} />
           </span>
           <span style={{ fontFamily:"monospace", fontSize:10, textTransform:"uppercase", letterSpacing:"0.26em", color: isLight ? "#1D4ED8" : "#93C5FD" }}>
-            Technology Company · Lagos, Nigeria
+            Microsoft Partner · Technology Company · Lagos
           </span>
         </div>
 
@@ -653,9 +653,9 @@ export default function HeroSection() {
         </h1>
 
         {/* Sub-copy */}
-        <p className="h-sub max-w-[440px] leading-relaxed mb-14"
+        <p className="h-sub max-w-[600px] leading-relaxed mb-14"
           style={{ fontSize:"clamp(15px,1.7vw,17px)", color: isLight ? "rgba(15,23,42,0.55)" : "rgba(255,255,255,0.42)", fontWeight:300, lineHeight:1.75 }}>
-          A Lagos technology company. We build software and look after the IT that Nigerian businesses run on.
+          Tekktopia is a Lagos technology company and Microsoft partner. We build custom software and apps, run IT support, cloud and Microsoft 365 for businesses, and make our own products: Schoolivio, TopiaDesk and CribXpert.
         </p>
 
         {/* CTA buttons */}

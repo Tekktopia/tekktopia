@@ -12,22 +12,22 @@ gsap.registerPlugin(ScrollTrigger);
 
 const PILLARS = [
   {
-    num: "01", icon: Zap,    color: "#3B82F6", glow: "rgba(59,130,246,0.18)",
+    num: "01", icon: Zap,    color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Speed Without Compromise",
     body:  "Agile process, real results — days not months. We move fast without cutting corners on quality, security, or scalability.",
   },
   {
-    num: "02", icon: Lock,   color: "#EF4444", glow: "rgba(239,68,68,0.18)",
+    num: "02", icon: Lock,   color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Security-First by Default",
     body:  "Every solution is hardened from day one. Cybersecurity isn't an afterthought — it's baked into every line of code and every deployment.",
   },
   {
-    num: "03", icon: Layers, color: "#F97316", glow: "rgba(249,115,22,0.18)",
+    num: "03", icon: Layers, color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Full-Stack Ownership",
     body:  "One team, end to end. Strategy, design, development, deployment, and 24/7 support — we own every layer so nothing falls through the cracks.",
   },
   {
-    num: "04", icon: Clock,  color: "#10B981", glow: "rgba(16,185,129,0.18)",
+    num: "04", icon: Clock,  color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Always-On Support",
     body:  "Your business doesn't sleep, and neither do we. 24/7 monitoring, helpdesk, and escalation keeps you operational no matter what.",
   },
@@ -182,7 +182,7 @@ export default function WhySection() {
       {/* Aurora blobs */}
       <div aria-hidden className="absolute pointer-events-none" style={{ width:800, height:800, borderRadius:"50%", top:"-20%", left:"-10%", background:"radial-gradient(circle,rgba(37,99,235,0.14) 0%,transparent 68%)", filter:"blur(90px)" }} />
       <div aria-hidden className="absolute pointer-events-none" style={{ width:600, height:600, borderRadius:"50%", bottom:"-15%", right:"-8%", background:"radial-gradient(circle,rgba(249,115,22,0.1) 0%,transparent 68%)", filter:"blur(100px)" }} />
-      <div aria-hidden className="absolute pointer-events-none" style={{ width:400, height:400, borderRadius:"50%", top:"50%", right:"30%", background:"radial-gradient(circle,rgba(139,92,246,0.08) 0%,transparent 68%)", filter:"blur(80px)" }} />
+      <div aria-hidden className="absolute pointer-events-none" style={{ width:400, height:400, borderRadius:"50%", top:"50%", right:"30%", background:"radial-gradient(circle,rgba(59,130,246,0.08) 0%,transparent 68%)", filter:"blur(80px)" }} />
 
       <div className="relative max-w-7xl mx-auto px-5 sm:px-8 md:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">

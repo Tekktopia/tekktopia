@@ -56,7 +56,7 @@ export default function OurTeamPage() {
               left: "50%",
               transform: "translateX(-50%)",
               background:
-                "radial-gradient(ellipse,rgba(139,92,246,0.10) 0%,transparent 65%)",
+                "radial-gradient(ellipse,rgba(59,130,246,0.10) 0%,transparent 65%)",
               filter: "blur(90px)",
             }}
           />
@@ -191,7 +191,7 @@ export default function OurTeamPage() {
               {[
                 { label: "4 Core Members", color: "#F97316" },
                 { label: "3 Continents", color: "#3B82F6" },
-                { label: "Pan-African Mission", color: "#8B5CF6" },
+                { label: "Pan-African Mission", color: "#3B82F6" },
               ].map(({ label, color }) => (
                 <div
                   key={label}
