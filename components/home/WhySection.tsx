@@ -14,17 +14,17 @@ const PILLARS = [
   {
     num: "01", icon: Zap,    color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Speed Without Compromise",
-    body:  "Agile process, real results — days not months. We move fast without cutting corners on quality, security, or scalability.",
+    body:  "Agile process, real results, days not months. We move fast without cutting corners on quality, security, or scalability.",
   },
   {
     num: "02", icon: Lock,   color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Security-First by Default",
-    body:  "Every solution is hardened from day one. Cybersecurity isn't an afterthought — it's baked into every line of code and every deployment.",
+    body:  "Every solution is hardened from day one. Cybersecurity isn't an afterthought, it's baked into every line of code and every deployment.",
   },
   {
     num: "03", icon: Layers, color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Full-Stack Ownership",
-    body:  "One team, end to end. Strategy, design, development, deployment, and 24/7 support — we own every layer so nothing falls through the cracks.",
+    body:  "One team, end to end. Strategy, design, development, deployment, and 24/7 support, we own every layer so nothing falls through the cracks.",
   },
   {
     num: "04", icon: Clock,  color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
@@ -63,28 +63,28 @@ export default function WhySection() {
 
     /* ── Per-card individual animations ── */
     const CARD_CONFIGS = [
-      /* Card 01 — slides in from the LEFT */
+      /* Card 01, slides in from the LEFT */
       {
         card:   { autoAlpha: 0, x: -70, y: 20, scale: 0.95, filter: "blur(10px)" },
         cardTo: { autoAlpha: 1, x: 0,   y: 0,  scale: 1,    filter: "blur(0px)", duration: 0.75, ease: "power3.out" },
         start:  "top 84%",
         delay:  0,
       },
-      /* Card 02 — slides in from the RIGHT */
+      /* Card 02, slides in from the RIGHT */
       {
         card:   { autoAlpha: 0, x: 70,  y: 20, scale: 0.95, filter: "blur(10px)" },
         cardTo: { autoAlpha: 1, x: 0,   y: 0,  scale: 1,    filter: "blur(0px)", duration: 0.75, ease: "power3.out" },
         start:  "top 84%",
         delay:  0.12,
       },
-      /* Card 03 — scales up from below */
+      /* Card 03, scales up from below */
       {
         card:   { autoAlpha: 0, x: 0, y: 60, scale: 0.88, filter: "blur(12px)" },
         cardTo: { autoAlpha: 1, x: 0, y: 0,  scale: 1,    filter: "blur(0px)", duration: 0.8, ease: "back.out(1.4)" },
         start:  "top 80%",
         delay:  0.06,
       },
-      /* Card 04 — drops in from above */
+      /* Card 04, drops in from above */
       {
         card:   { autoAlpha: 0, x: 0, y: -50, scale: 0.94, filter: "blur(10px)" },
         cardTo: { autoAlpha: 1, x: 0, y: 0,   scale: 1,    filter: "blur(0px)", duration: 0.75, ease: "power3.out" },
@@ -226,7 +226,7 @@ export default function WhySection() {
             </p>
             <p className="why-body mb-12 max-w-md"
               style={{ fontSize:"clamp(13px,1.4vw,15px)", color:isLight ? "rgba(15, 23, 42, 0.55)" :"rgba(255,255,255,0.55)", fontWeight:300, lineHeight:1.8 }}>
-              Our clients stay because we deliver — on time, within budget, and beyond expectations. Every time.
+              Our clients stay because we deliver, on time, within budget, and beyond expectations. Every time.
             </p>
 
             {/* CTAs */}
@@ -261,7 +261,7 @@ export default function WhySection() {
             </div>
           </div>
 
-          {/* ── Right — 2×2 pillar cards ── */}
+          {/* ── Right, 2×2 pillar cards ── */}
           <div className="why-right grid grid-cols-1 sm:grid-cols-2 gap-4">
             {PILLARS.map(({ num, icon: Icon, color, glow, title, body }, i) => (
               <div
@@ -307,11 +307,6 @@ export default function WhySection() {
                   </p>
                 </div>
 
-                {/* Bottom color line */}
-                <div className="wc-line" style={{
-                  position: "absolute", bottom: 0, left: 0, right: 0, height: 2,
-                  background: `linear-gradient(to right, transparent, ${color}55, transparent)`,
-                }} />
               </div>
             ))}
           </div>

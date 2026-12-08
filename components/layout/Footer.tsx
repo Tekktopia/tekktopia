@@ -153,7 +153,7 @@ function NewsletterForm() {
 const SERVICE_LINKS = [
   { label: "Software Development", href: "/services/software-development" },
   { label: "IT Support", href: "/services/it-support" },
-  { label: "M365 Provisioning", href: "/services/m365" },
+  { label: "Microsoft 365", href: "/services/m365" },
   { label: "Cybersecurity", href: "/services/cybersecurity" },
   { label: "Cloud Computing", href: "/services/cloud-computing" },
   { label: "Data Analytics", href: "/services/data-analytics" },
@@ -167,6 +167,7 @@ const SERVICE_LINKS = [
 const COMPANY_LINKS = [
   { label: "About Us", href: "/about" },
   { label: "Tech Company in Lagos", href: "/tech-company-lagos-nigeria" },
+  { label: "Microsoft Partner", href: "/microsoft-partner-lagos-nigeria" },
   { label: "Projects", href: "/projects" },
   { label: "Our Team", href: "/team" },
   { label: "Careers", href: "/careers" },
@@ -311,7 +312,7 @@ export default function Footer() {
               marginBottom: 28,
             }}
           >
-            We build the technology that drives your business forward — from
+            We build the technology that drives your business forward, from
             managed IT to custom software, cloud, and beyond.
           </p>
 
@@ -538,7 +539,7 @@ export default function Footer() {
               marginBottom: 18,
             }}
           >
-            Tech insights, company news, and industry trends — straight to your
+            Tech insights, company news, and industry trends, straight to your
             inbox.
           </p>
           <NewsletterForm />

@@ -15,7 +15,7 @@ const POINTS = [
   },
   {
     label: "Outcomes over outputs.",
-    body: "We measure success in business results — not deliverables. If it doesn't move your needle, we say so.",
+    body: "We measure success in business results, not deliverables. If it doesn't move your needle, we say so.",
   },
   {
     label: "Transparent by default.",
@@ -23,7 +23,7 @@ const POINTS = [
   },
   {
     label: "Built to last.",
-    body: "Clean code, documented systems, and sensible architecture choices. We build things we're happy to inherit — and to maintain.",
+    body: "Clean code, documented systems, and sensible architecture choices. We build things we're happy to inherit, and to maintain.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function WhyUsStrip() {
 
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_2fr] gap-12 lg:gap-20 items-start">
 
-          {/* Left — heading */}
+          {/* Left, heading */}
           <div className="lg:sticky lg:top-28">
             <div className="wu-eyebrow flex items-center gap-3 mb-6">
               <span style={{ height: 1, width: 24, background: "#F97316", display: "block", borderRadius: 99 }} />
@@ -86,7 +86,7 @@ export default function WhyUsStrip() {
             </h2>
           </div>
 
-          {/* Right — points */}
+          {/* Right, points */}
           <div className="flex flex-col gap-0">
             {POINTS.map(({ label, body }, i) => (
               <div

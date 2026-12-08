@@ -182,7 +182,7 @@ export default function OurTeamPage() {
               }}
             >
               A small, experienced team of engineers, designers, and
-              strategists — each one hand-picked for their craft and their
+              strategists, each one hand-picked for their craft and their
               character.
             </p>
 
@@ -274,7 +274,7 @@ export default function OurTeamPage() {
                   marginBottom: 16,
                 }}
               >
-                — Want to join us?
+               Want to join us?
               </p>
               <p
                 style={{

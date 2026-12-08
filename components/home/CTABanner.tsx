@@ -64,7 +64,7 @@ export default function CTABanner() {
         }}
       />
 
-      {/* Aurora — centred spotlight */}
+      {/* Aurora, centred spotlight */}
       <div aria-hidden className="absolute pointer-events-none" style={{ width: 1000, height: 1000, borderRadius: "50%", top: "50%", left: "50%", transform: "translate(-50%,-50%)", background: "radial-gradient(circle,rgba(37,99,235,0.15) 0%,transparent 62%)", filter: "blur(72px)" }} />
       <div aria-hidden className="absolute pointer-events-none" style={{ width: 500,  height: 500,  borderRadius: "50%", top: "-15%", right: "8%",  background: "radial-gradient(circle,rgba(249,115,22,0.11) 0%,transparent 68%)", filter: "blur(90px)" }} />
       <div aria-hidden className="absolute pointer-events-none" style={{ width: 400,  height: 400,  borderRadius: "50%", bottom: "-12%", left: "8%",  background: "radial-gradient(circle,rgba(139,92,246,0.09) 0%,transparent 68%)", filter: "blur(80px)" }} />
@@ -85,13 +85,9 @@ export default function CTABanner() {
             border: isLight ? "1px solid rgba(37,99,235,0.28)" : "1px solid rgba(249,115,22,0.28)",
             backdropFilter: "blur(12px)",
           }}>
-          <span className="relative flex w-1.5 h-1.5 flex-shrink-0">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-70" style={{ background: isLight ? "#2563EB" : "#F97316" }} />
-            <span className="relative inline-flex rounded-full w-1.5 h-1.5" style={{ background: isLight ? "#2563EB" : "#F97316" }} />
-          </span>
           <Calendar style={{ width: 11, height: 11, color: isLight ? "#2563EB" : "#FB923C", flexShrink: 0 }} strokeWidth={2} />
           <span style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.26em", color: isLight ? "#2563EB" : "#FB923C" }}>
-            Free consultation — no commitment
+            Free consultation, no commitment
           </span>
         </div>
 
@@ -101,9 +97,9 @@ export default function CTABanner() {
           style={{ fontSize: "clamp(40px,7.5vw,100px)", lineHeight: 0.9, letterSpacing: "-0.03em" }}
         >
           {[
-            { line: "Ready to build",   accent: false, },
-            { line: "something that",   accent: false, },
-            { line: "actually works?",  accent: true,   },
+            { line: "Let's talk about",  accent: false, },
+            { line: "your next",        accent: false, },
+            { line: "project.",         accent: true,   },
           ].map(({ line, accent }, li) => (
             <span key={li} className="block">
               {line.split(" ").map((word, wi) => (
@@ -120,7 +116,7 @@ export default function CTABanner() {
         {/* Sub-copy */}
         <p className="cta-sub mx-auto mb-12 max-w-xl"
           style={{ fontSize: "clamp(15px,1.6vw,17px)", color: isLight ? "rgba(15, 23, 42, 0.62)" : "rgba(255,255,255,0.62)", fontWeight: 300, lineHeight: 1.78 }}>
-          Whether you need IT support, a custom platform, or a full digital overhaul — book a free 30-minute strategy session and let&apos;s talk.
+          Whether you need IT support, a custom platform, or a full digital overhaul, book a free 30-minute strategy session and let&apos;s talk.
         </p>
 
         {/* CTA buttons */}

@@ -50,7 +50,7 @@ const PROJECTS = [
     client: "Tekktopia",
     category: "Our Products",
     description:
-      "Our customer support platform: one inbox for email, WhatsApp, portal and voice, with SLA monitoring and IT asset management. Live at topiadesk.com.",
+      "Our customer support and CRM platform: one inbox for email, WhatsApp, portal and voice, customer records, SLA monitoring and IT asset management. Live at topiadesk.com.",
     tags: ["React", "TypeScript", "PostgreSQL", "Cloud"],
     color: "#3B82F6",
     year: "Live",

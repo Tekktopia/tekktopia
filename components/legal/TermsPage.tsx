@@ -27,8 +27,8 @@ const sections = [
           Microsoft 365 provisioning, AI solutions, and IT consultancy.
         </p>
         <p>
-          The specific terms governing any service engagement — including scope,
-          deliverables, fees, and timelines — will be set out in a separate
+          The specific terms governing any service engagement, including scope,
+          deliverables, fees, and timelines, will be set out in a separate
           written agreement or statement of work between Tekktopia and the client.
           In the event of a conflict between these Terms of Use and a client
           agreement, the client agreement shall prevail.
@@ -41,8 +41,8 @@ const sections = [
     body: (
       <div className="flex flex-col gap-3">
         <p>
-          All content on this website — including text, graphics, logos, images,
-          and software — is the property of Tekktopia Limited or its content
+          All content on this website, including text, graphics, logos, images,
+          and software, is the property of Tekktopia Limited or its content
           suppliers and is protected by applicable intellectual property laws.
           You may not reproduce, distribute, or create derivative works without
           our prior written consent.

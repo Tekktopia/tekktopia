@@ -33,7 +33,7 @@ const PARTNERS = [
     accent: "#10B981",
     desc: "Financial Services",
     logo: "https://linerose-financials.ca/logo-w.png",
-    logoBg: "transparent",   // white logo — sits directly on dark bg
+    logoBg: "transparent",   // white logo, sits directly on dark bg
     logoFilter: "none",
   },
   {
@@ -50,8 +50,8 @@ const PARTNERS = [
     abbr: "AG",
     accent: "#F59E0B",
     desc: "Legal & Advisory",
-    logo: null,
-    logoBg: null,
+    logo: "/partner-almond-gavel.svg",
+    logoBg: "rgba(255,255,255,0.92)",
     logoFilter: "none",
   },
   {
@@ -77,7 +77,7 @@ const PARTNERS = [
     abbr: "LI",
     accent: "#06B6D4",
     desc: "Connectivity & Cloud",
-    // white logo variant — renders directly on dark bg
+    // white logo variant, renders directly on dark bg
     logo: "https://liquid.tech/wp-content/uploads/2022/12/logo_LIQUID_white.png",
     logoBg: "transparent",
     logoFilter: "none",
@@ -270,7 +270,7 @@ export default function PartnersStrip() {
 
         <p className="ps-sub mt-4 mx-auto max-w-lg"
           style={{ fontSize: "clamp(13px,1.4vw,15px)", color: isLight ? "rgba(15,23,42,0.48)" : "rgba(255,255,255,0.48)", lineHeight: 1.8, fontWeight: 300 }}>
-          We work alongside industry leaders and innovators — delivering results for brands that demand excellence.
+          We work alongside industry leaders and innovators, delivering results for brands that demand excellence.
         </p>
 
         <div className="ps-divider mx-auto mt-8"
@@ -279,7 +279,7 @@ export default function PartnersStrip() {
             : "linear-gradient(to right, transparent, rgba(255,255,255,0.12), transparent)" }} />
       </div>
 
-      {/* Row 1 — left to right */}
+      {/* Row 1, left to right */}
       <div className="relative w-full overflow-hidden mb-4"
         style={{
           maskImage: "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
@@ -290,7 +290,7 @@ export default function PartnersStrip() {
         </div>
       </div>
 
-      {/* Row 2 — right to left, offset */}
+      {/* Row 2, right to left, offset */}
       <div className="relative w-full overflow-hidden"
         style={{
           maskImage: "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)",
@@ -309,13 +309,6 @@ export default function PartnersStrip() {
           background: isLight ? "rgba(15,23,42,0.04)" : "rgba(255,255,255,0.04)",
           border: isLight ? "1px solid rgba(15,23,42,0.08)" : "1px solid rgba(255,255,255,0.08)",
         }}>
-          <span style={{
-            width: 7, height: 7, borderRadius: "50%",
-            background: "#10B981",
-            boxShadow: "0 0 8px #10B981",
-            display: "inline-block",
-            animation: "ps-pulse 2s infinite",
-          }} />
           <span style={{ fontSize: 13, color: isLight ? "rgba(15,23,42,0.45)" : "rgba(255,255,255,0.45)", fontFamily: "monospace", letterSpacing: "0.08em" }}>
             {PARTNERS.length} active partnerships
           </span>

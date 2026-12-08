@@ -6,6 +6,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ArrowUpRight, Shield, TrendingUp, Zap, Code2, FolderOpen, Users, CalendarDays, Headphones } from "lucide-react";
 import { useTheme } from "@/context/ThemeContext";
+import MicrosoftLogo from "@/components/ui/MicrosoftLogo";
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const TICKER = [
@@ -21,12 +22,12 @@ const STATS = [
 const TERMINAL_LINES = [
   { t:"cmd",     text:"$ git push origin production"  },
   { t:"output",  text:"  Compressing objects: 100%"   },
-  { t:"success", text:"✓  Build passed — 0 errors"    },
+  { t:"success", text:"✓  Build passed, 0 errors"    },
   { t:"cmd",     text:"$ kubectl rollout status"      },
   { t:"output",  text:"  Waiting for rollout..."      },
   { t:"success", text:"✓  Deployed to production"     },
   { t:"cmd",     text:"$ uptime --sla"                },
-  { t:"success", text:"✓  99.9% — all systems go"     },
+  { t:"success", text:"✓  99.9%, all systems go"     },
 ];
 const PACKET_PROTOS = [
   { name:"HTTPS", color:"#3B82F6", bg:"rgba(59,130,246,0.14)"  },
@@ -65,7 +66,7 @@ function TerminalCard() {
   const cardRef   = useRef<HTMLDivElement>(null);
   const outputRef = useRef<HTMLDivElement>(null);
 
-  // Buttery organic float — three mismatched sine waves
+  // Buttery organic float, three mismatched sine waves
   useEffect(() => {
     gsap.to(cardRef.current, { y:-12, duration:3.8, ease:"sine.inOut", yoyo:true, repeat:-1 });
     gsap.to(cardRef.current, { x:6,   duration:5.2, ease:"sine.inOut", yoyo:true, repeat:-1, delay:0.9 });
@@ -125,10 +126,6 @@ function TerminalCard() {
           </div>
           <span style={{ fontFamily:"monospace", fontSize:9, textTransform:"uppercase", letterSpacing:"0.25em", color:"rgba(255,255,255,0.18)" }}>terminal</span>
           <div style={{ display:"flex", alignItems:"center", gap:6 }}>
-            <span style={{ position:"relative", display:"flex", width:7, height:7 }}>
-              <span style={{ position:"absolute", inset:0, borderRadius:"50%", background:"#4ADE80", animation:"ping 1.5s ease-in-out infinite", opacity:0.6 }} className="animate-ping" />
-              <span style={{ position:"relative", width:7, height:7, borderRadius:"50%", background:"#4ADE80", display:"block" }} />
-            </span>
             <span style={{ fontFamily:"monospace", fontSize:9, color:"#4ADE80" }}>live</span>
           </div>
         </div>
@@ -239,10 +236,6 @@ function PacketSnifferCard() {
             </span>
           </div>
           <div style={{ display:"flex", alignItems:"center", gap:6 }}>
-            <span style={{ position:"relative", display:"flex", width:7, height:7 }}>
-              <span className="animate-ping" style={{ position:"absolute", inset:0, borderRadius:"50%", background:"#3B82F6", opacity:0.6 }} />
-              <span style={{ position:"relative", width:7, height:7, borderRadius:"50%", background:"#3B82F6", display:"block" }} />
-            </span>
             <span style={{ fontFamily:"monospace", fontSize:9, color:"#3B82F6" }}>live</span>
           </div>
         </div>
@@ -295,7 +288,7 @@ export default function HeroSection() {
   const wordGlitchMap = useRef<Map<HTMLElement, gsap.core.Timeline>>(new Map());
   // Words slide up into view on load. Hover and the ambient glitch call
   // killTweensOf(), which would freeze a word mid-slide (hidden below its line)
-  // if they ran first — e.g. mouse over the headline at load, or a background
+  // if they ran first, e.g. mouse over the headline at load, or a background
   // tab where the slide-in is paused but timers still fire. So no glitch until
   // the slide-in has finished.
   const wordsEntered = useRef(false);
@@ -504,7 +497,7 @@ export default function HeroSection() {
     gsap.set(".h-badge",  { opacity:0, scale:0.88, y:8, filter:"blur(4px)" });
     gsap.set(".h-marq",   { opacity:0 });
 
-    // ── Main timeline — longer, smoother durations ──────────────────────
+    // ── Main timeline, longer, smoother durations ──────────────────────
     const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
 
     tl
@@ -620,16 +613,14 @@ export default function HeroSection() {
       <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center max-w-[720px] mx-auto w-full px-6 pt-28 pb-16">
 
         {/* Eyebrow pill */}
-        <div className="h-eye inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full mb-12"
+        <Link href="/microsoft-partner-lagos-nigeria"
+          className="h-eye inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full mb-12"
           style={{ background: isLight ? "rgba(37,99,235,0.1)" : "rgba(37,99,235,0.1)", border: isLight ? "1px solid rgba(37,99,235,0.4)" : "1px solid rgba(37,99,235,0.28)", backdropFilter:"blur(12px)" }}>
-          <span className="relative flex w-1.5 h-1.5">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-70" style={{ background: isLight ? "#2563EB" : "#60A5FA" }} />
-            <span className="relative inline-flex rounded-full w-1.5 h-1.5" style={{ background: isLight ? "#2563EB" : "#60A5FA" }} />
-          </span>
+          <MicrosoftLogo size={14} />
           <span style={{ fontFamily:"monospace", fontSize:10, textTransform:"uppercase", letterSpacing:"0.26em", color: isLight ? "#1D4ED8" : "#93C5FD" }}>
             Microsoft Partner · Technology Company · Lagos
           </span>
-        </div>
+        </Link>
 
         {/* Headline */}
         <h1 className="font-display font-black uppercase mb-9 select-none"
@@ -751,8 +742,6 @@ export default function HeroSection() {
             <span key={i}
               className="inline-flex items-center gap-3 px-8"
               style={{ fontFamily:"monospace", fontSize:11, textTransform:"uppercase", letterSpacing:"0.2em", color: isLight ? "rgba(15,23,42,0.45)" : "rgba(255,255,255,0.5)", }}>
-              <span className="rounded-full flex-shrink-0"
-                style={{ width:6, height:6, background:"#F97316", display:"block" }} />
               {item}
             </span>
           ))}

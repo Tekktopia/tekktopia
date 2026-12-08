@@ -15,21 +15,21 @@ const PILLARS = [
     color: "#F97316",
     glow: "rgba(249,115,22,0.10)",
     title: "Partnership",
-    body: "We embed ourselves in your team — not as vendors, but as a long-term tech partner invested in your outcomes.",
+    body: "We embed ourselves in your team, not as vendors, but as a long-term tech partner invested in your outcomes.",
   },
   {
     Icon: Zap,
     color: "#3B82F6",
     glow: "rgba(59,130,246,0.10)",
     title: "Excellence",
-    body: "Every line of code, every deployment, every support ticket — held to the same standard we'd set for ourselves.",
+    body: "Every line of code, every deployment, every support ticket, held to the same standard we'd set for ourselves.",
   },
   {
     Icon: Target,
     color: "#F97316",
     glow: "rgba(249,115,22,0.10)",
     title: "Results",
-    body: "We measure success in shipped products, uptime records, and clients who keep coming back — nothing else.",
+    body: "We measure success in shipped products, uptime records, and clients who keep coming back, nothing else.",
   },
 ];
 
@@ -94,7 +94,7 @@ export default function MissionSection() {
         {/* ── Header block ── */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 mb-16 items-end">
 
-          {/* Left — eyebrow + 2-line title */}
+          {/* Left, eyebrow + 2-line title */}
           <div>
             <div className="ms-eyebrow flex items-center gap-3 mb-6">
               <span style={{ height: 1, width: 24, background: "#F97316", display: "block", borderRadius: 99 }} />
@@ -120,7 +120,7 @@ export default function MissionSection() {
             </h2>
           </div>
 
-          {/* Right — intro paragraph */}
+          {/* Right, intro paragraph */}
           <div className="flex flex-col gap-4">
             <p className="ms-body"
               style={{ fontSize: "clamp(14px,1.45vw,16px)", color: isLight ? "rgba(15, 23, 42, 0.68)" : "rgba(255,255,255,0.68)", fontWeight: 300, lineHeight: 1.85 }}>
@@ -128,7 +128,7 @@ export default function MissionSection() {
             </p>
             <p className="ms-body"
               style={{ fontSize: "clamp(14px,1.45vw,16px)", color: isLight ? "rgba(15, 23, 42, 0.48)" : "rgba(255,255,255,0.48)", fontWeight: 300, lineHeight: 1.85 }}>
-              From Lagos, we&apos;ve grown into a full-stack tech firm trusted by companies across Nigeria, Canada, and beyond — delivering software, infrastructure, cybersecurity and IT strategy.
+              From Lagos, we&apos;ve grown into a full-stack tech firm trusted by companies across Nigeria, Canada, and beyond, delivering software, infrastructure, cybersecurity and IT strategy.
             </p>
           </div>
         </div>
@@ -154,7 +154,6 @@ export default function MissionSection() {
               }}
             >
               {/* Top accent */}
-              <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, borderRadius: "12px 12px 0 0", background: `linear-gradient(to right, ${color}, transparent)` }} />
 
               <div style={{ width: 42, height: 42, borderRadius: 11, background: glow, border: `1px solid ${color}25`, display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 16 }}>
                 <Icon style={{ width: 18, height: 18, color }} strokeWidth={1.6} />
@@ -174,20 +173,19 @@ export default function MissionSection() {
               color: "#F97316",
               glow: isLight ? "rgba(15, 23, 42, 0.18)" : "rgba(249,115,22,0.16)",
               label: "Our Mission",
-              text: "To give African businesses reliable, secure, and scalable technology — delivering end-to-end solutions that remove friction, accelerate growth, and create lasting digital advantage.",
+              text: "To give African businesses reliable, secure, and scalable technology, delivering end-to-end solutions that remove friction, accelerate growth, and create lasting digital advantage.",
             },
             {
               Icon: Eye,
               color: "#3B82F6",
               glow: isLight ? "rgba(15, 23, 42, 0.18)" : "rgba(59,130,246,0.16)",
               label: "Our Vision",
-              text: "A future where every African business — from ambitious startup to established enterprise — has access to the same quality of technology that large international companies use.",
+              text: "A future where every African business, from ambitious startup to established enterprise, has access to the same quality of technology that large international companies use.",
             },
           ].map(({ Icon, color, glow, label, text }) => (
             <div key={label} className="ms-card relative p-7 rounded-2xl overflow-hidden"
               style={{ background: isLight ? "rgba(15, 23, 42, 0.02)" : "rgba(255,255,255,0.025)", border: isLight ? "rgba(15, 23, 42, 0.08)" : "1px solid rgba(255,255,255,0.07)" }}>
               {/* Bottom accent */}
-              <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 2, background: `linear-gradient(to right, transparent, ${color}55, transparent)` }} />
 
               <div className="flex items-start gap-4">
                 <div style={{ width: 46, height: 46, borderRadius: 13, flexShrink: 0, background: glow, border: `1px solid ${color}30`, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: `0 0 18px ${glow}` }}>

@@ -26,7 +26,7 @@ const SERVICES: Service[] = [
   {
     num: "01", icon: Code2,
     name: "Software Development",
-    desc: "End-to-end engineering for web apps, APIs, and enterprise platforms — from zero-to-one MVPs to complex distributed systems.",
+    desc: "End-to-end engineering for web apps, APIs, and enterprise platforms, from zero-to-one MVPs to complex distributed systems.",
     tags: ["React", "Next.js", "Node.js", "Python", "TypeScript"],
     href: "/services/software-development",
   },
@@ -47,7 +47,7 @@ const SERVICES: Service[] = [
   {
     num: "04", icon: Cpu,
     name: "AI & Emerging Tech",
-    desc: "LLM-powered products, ML pipelines, and IoT integrations that solve real business problems — not just demo well.",
+    desc: "LLM-powered products, ML pipelines, and IoT integrations that solve real business problems, not just demo well.",
     tags: ["OpenAI", "LangChain", "MLOps", "Computer Vision"],
     href: "/services/emerging-tech",
   },
@@ -75,14 +75,14 @@ const SERVICES: Service[] = [
   {
     num: "08", icon: Palette,
     name: "Product Design",
-    desc: "UX research, interface design, and design systems grounded in real user behaviour — not guesswork.",
+    desc: "UX research, interface design, and design systems grounded in real user behaviour, not guesswork.",
     tags: ["Figma", "UX Research", "Design Systems", "Accessibility"],
     href: "/services/product-design",
   },
   {
     num: "09", icon: LayoutGrid,
-    name: "M365 Provisioning",
-    desc: "Full Microsoft 365 licensing, migration, and administration — Teams, SharePoint, Intune, and Entra ID.",
+    name: "Microsoft 365",
+    desc: "Full Microsoft 365 licensing, migration, and administration, Teams, SharePoint, Intune, and Entra ID.",
     tags: ["Microsoft 365", "Teams", "SharePoint", "Intune"],
     href: "/services/m365",
   },
@@ -174,7 +174,7 @@ export default function ServicesList() {
                 <div className="absolute top-0 inset-x-0 h-px opacity-0 group-hover:opacity-100 transition-opacity duration-500"
                   style={{ background: "linear-gradient(to right,transparent,rgba(255,255,255,0.22),transparent)" }} />
 
-                {/* Number — ghost top right */}
+                {/* Number, ghost top right */}
                 <div className="flex items-start justify-between mb-8">
                   {/* Icon */}
                   <div style={{

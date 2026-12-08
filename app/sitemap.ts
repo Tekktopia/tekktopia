@@ -9,6 +9,7 @@ type Freq = MetadataRoute.Sitemap[number]["changeFrequency"];
 const PAGES: { path: string; priority: number; changeFrequency: Freq }[] = [
   { path: "",                            priority: 1.0,  changeFrequency: "weekly"  },
   { path: "/tech-company-lagos-nigeria", priority: 0.95, changeFrequency: "monthly" },
+  { path: "/microsoft-partner-lagos-nigeria", priority: 0.9, changeFrequency: "monthly" },
   { path: "/services",                   priority: 0.9,  changeFrequency: "weekly"  },
   ...SERVICES.map(s => ({ path: `/services/${s.slug}`, priority: 0.85, changeFrequency: "monthly" as Freq })),
   { path: "/about",                      priority: 0.8,  changeFrequency: "monthly" },

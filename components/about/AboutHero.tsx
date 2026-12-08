@@ -106,14 +106,12 @@ export default function AboutHero() {
     gsap.set(".ah-cta",       { autoAlpha: 0, y: 16 });
     gsap.set(".ah-badge",     { autoAlpha: 0, scale: 0.88 });
     gsap.set(".ah-deco-line", { scaleY: 0, transformOrigin: "top" });
-    gsap.set(".ah-deco-dot",  { autoAlpha: 0, scale: 0 });
     gsap.set(".ah-divider",   { scaleX: 0, transformOrigin: "center" });
     gsap.set(".ah-stat",      { autoAlpha: 0, y: 26 });
     gsap.set(".ah-scroll",    { autoAlpha: 0 });
 
     gsap.timeline({ defaults: { ease: "power3.out" } })
       .to(".ah-deco-line", { scaleY: 1, duration: 1.4, ease: "power2.inOut" }, 0)
-      .to(".ah-deco-dot",  { autoAlpha: 1, scale: 1, duration: 0.6 },          0.9)
       .to(".ah-eyebrow",   { autoAlpha: 1, y: 0, duration: 0.6 },              0.15)
       .to(".ah-word",      { yPercent: 0, duration: 1.1, stagger: 0.07 },      0.38)
       .to(".ah-sub",       { autoAlpha: 1, y: 0, filter: "blur(0px)", duration: 0.8 }, "-=0.45")
@@ -168,12 +166,8 @@ export default function AboutHero() {
       {/* Side deco lines */}
       <div aria-hidden className="ah-deco-line pointer-events-none absolute hidden lg:block"
         style={{ left: "5%", top: "14%", bottom: "20%", width: 1, background: "linear-gradient(to bottom,transparent,rgba(249,115,22,0.22) 40%,rgba(249,115,22,0.22) 60%,transparent)" }} />
-      <div aria-hidden className="ah-deco-dot pointer-events-none absolute hidden lg:block"
-        style={{ left: "calc(5% - 3.5px)", top: "50%", width: 8, height: 8, borderRadius: "50%", background: "#F97316", boxShadow: "0 0 14px rgba(249,115,22,0.7)", transform: "translateY(-50%)" }} />
       <div aria-hidden className="ah-deco-line pointer-events-none absolute hidden lg:block"
         style={{ right: "5%", top: "14%", bottom: "20%", width: 1, background: "linear-gradient(to bottom,transparent,rgba(59,130,246,0.22) 40%,rgba(59,130,246,0.22) 60%,transparent)" }} />
-      <div aria-hidden className="ah-deco-dot pointer-events-none absolute hidden lg:block"
-        style={{ right: "calc(5% - 3.5px)", top: "50%", width: 8, height: 8, borderRadius: "50%", background: "#3B82F6", boxShadow: "0 0 14px rgba(59,130,246,0.7)", transform: "translateY(-50%)" }} />
 
       {/* ── Main content ──────────────────────────────────────────────────── */}
       <div className="relative flex-1 flex flex-col items-center justify-center text-center px-5 sm:px-8 md:px-12 pb-4" style={{ zIndex: 2 }}>
@@ -182,13 +176,12 @@ export default function AboutHero() {
         <div className="ah-eyebrow inline-flex items-center gap-2.5 mb-9 px-4 py-2 rounded-full"
           style={{ background: isLight ? "rgba(37,99,235,0.1)" : "rgba(249,115,22,0.08)",
             border: isLight ? "1px solid rgba(37,99,235,0.28)" : "1px solid rgba(249,115,22,0.28)", }}>
-          <span style={{ width: 6, height: 6, borderRadius: "50%", background: isLight ? "#2563EB" : "#F97316", boxShadow: "0 0 8px #F97316", animation: "ahPulse 2s infinite", display: "inline-block", flexShrink: 0 }} />
           <span style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.3em", color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)", }}>
             Our Story · Est. 2024
           </span>
         </div>
 
-        {/* ── Headline — 2 lines, colour change on hover ── */}
+        {/* ── Headline, 2 lines, colour change on hover ── */}
         <h1
           className="font-display font-black uppercase mb-9 select-none"
           style={{ fontSize: "clamp(46px,8.5vw,118px)", lineHeight: 0.9, letterSpacing: "-0.04em" }}
@@ -223,7 +216,7 @@ export default function AboutHero() {
         {/* Sub-line */}
         <p className="ah-sub max-w-md mb-10"
           style={{ fontSize: "clamp(14px,1.4vw,16px)", color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)", fontWeight: 300, lineHeight: 1.8 }}>
-          From Lagos to the world — we build the software, infrastructure, and systems that ambitious African businesses use to compete globally.
+          From Lagos to the world, we build the software, infrastructure, and systems that ambitious African businesses use to compete globally.
         </p>
 
         {/* CTAs */}

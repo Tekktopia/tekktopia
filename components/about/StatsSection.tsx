@@ -95,7 +95,6 @@ export default function StatsSection() {
                   overflow: "hidden",
                 }}>
                 {/* Top accent line */}
-                <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(to right, transparent, ${accent}66, transparent)` }} />
 
                 <div className="flex items-end gap-0.5 mb-2">
                   {isNumeric ? (

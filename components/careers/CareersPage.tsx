@@ -176,7 +176,7 @@ export default function CareersPage() {
               letterSpacing: "0.28em", color: "#F97316", opacity: 0.8,
               marginBottom: 20, textAlign: "center",
             }}>
-              — Why people love working here
+             Why people love working here
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
@@ -185,7 +185,7 @@ export default function CareersPage() {
                   {
                     Icon: Zap,
                     title: "Move fast",
-                    body: "We ship real products to real users. No endless meetings — just meaningful work that makes an impact.",
+                    body: "We ship real products to real users. No endless meetings, just meaningful work that makes an impact.",
                     color: "#3B82F6",
                   },
                   {
@@ -197,7 +197,7 @@ export default function CareersPage() {
                   {
                     Icon: Users,
                     title: "Grow together",
-                    body: "We invest in our people — mentorship, training, and a culture where asking questions is always welcome.",
+                    body: "We invest in our people, mentorship, training, and a culture where asking questions is always welcome.",
                     color: "#F97316",
                   },
                 ] as { Icon: LucideIcon; title: string; body: string; color: string }[]
@@ -212,11 +212,6 @@ export default function CareersPage() {
                   }}
                 >
                   {/* colour top line */}
-                  <div style={{
-                    position: "absolute", top: 0, left: 0, right: 0, height: 2,
-                    borderRadius: "16px 16px 0 0",
-                    background: `linear-gradient(to right,${color}88,transparent)`,
-                  }} />
                   {/* Icon box */}
                   <div style={{
                     width: 46, height: 46, borderRadius: 12, display: "flex",

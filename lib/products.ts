@@ -29,11 +29,12 @@ const PRODUCTS: Product[] = [
     name: "TopiaDesk",
     url: "https://www.topiadesk.com",
     domain: "topiadesk.com",
-    category: "Customer support platform",
+    category: "Customer support & CRM",
     summary:
-      "A fast customer support platform for African teams: helpdesk, WhatsApp, SLA monitoring and IT asset management in one simple workspace.",
+      "Customer support and customer relationship management (CRM) for African teams: helpdesk, WhatsApp, customer records, SLA monitoring and IT assets in one simple workspace.",
     points: [
       "One inbox for email, WhatsApp, portal and voice requests",
+      "Customer records and history for every contact (CRM)",
       "Automatic routing and workflows",
       "Real-time SLA monitoring",
       "IT assets linked to support tickets",

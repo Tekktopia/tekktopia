@@ -76,7 +76,7 @@ const SERVICES: Service[] = [
     href: "/services/product-design",       color: "#F97316", glow: "rgba(249,115,22,0.10)",
   },
   {
-    num: "09", icon: LayoutGrid,  name: "M365 Provisioning",
+    num: "09", icon: LayoutGrid,  name: "Microsoft 365 Services",
     desc: "As a Microsoft partner: Microsoft 365 licensing, migration and management. Teams, SharePoint, Exchange, Intune and Entra ID.",
     tags: ["Microsoft 365", "Teams", "SharePoint", "Intune"],
     href: "/services/m365",                 color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
@@ -309,7 +309,7 @@ export default function ServicesGrid() {
           ))}
         </div>
 
-        {/* Remaining 4 — hidden by default */}
+        {/* Remaining 4, hidden by default */}
         <div
           ref={moreRef}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10"

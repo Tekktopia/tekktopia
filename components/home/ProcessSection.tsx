@@ -36,7 +36,7 @@ const STEPS: Step[] = [
   {
     num: "03", icon: Code2, color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Agile Development",
-    body: "Two-week sprints with continuous demos. You're always in the loop — no black boxes, no surprises. Iterative, testable, visible progress every step of the way.",
+    body: "Two-week sprints with continuous demos. You're always in the loop, no black boxes, no surprises. Iterative, testable, visible progress every step of the way.",
     tags: ["Sprints", "CI/CD", "Code Review"],
   },
   {
@@ -48,7 +48,7 @@ const STEPS: Step[] = [
   {
     num: "05", icon: Rocket, color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Launch & Ongoing Support",
-    body: "Deployment, monitoring setup, and 24/7 managed support. Your success doesn't end at launch — it begins there. We stay on.",
+    body: "Deployment, monitoring setup, and 24/7 managed support. Your success doesn't end at launch, it begins there. We stay on.",
     tags: ["Deployment", "Monitoring", "24/7 Support"],
   },
 ];
@@ -64,7 +64,7 @@ export default function ProcessSection() {
     gsap.set(".proc-word",    { yPercent: 110 });
     gsap.set(".proc-row",     { autoAlpha: 0, y: 36, filter: "blur(6px)" });
 
-    // Header — fires once when section enters
+    // Header, fires once when section enters
     gsap.timeline({
       scrollTrigger: {
         trigger: sectionRef.current,
@@ -218,7 +218,7 @@ export default function ProcessSection() {
                     </p>
                   </div>
 
-                  {/* Tags — vertical stack, right-aligned */}
+                  {/* Tags, vertical stack, right-aligned */}
                   <div className="flex flex-col items-end gap-2 pl-6">
                     {step.tags.map(tag => (
                       <span key={tag} style={{

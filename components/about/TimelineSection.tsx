@@ -14,7 +14,7 @@ const MILESTONES = [
     quarter: "Q1",
     color: "#F97316",
     title: "Tekktopia Founded",
-    body: "The company was incorporated in Lagos, Nigeria with a founding team of 4 engineers and a clear mandate — deliver world-class technology to African businesses.",
+    body: "The company was incorporated in Lagos, Nigeria with a founding team of 4 engineers and a clear mandate, deliver world-class technology to African businesses.",
   },
   {
     year: "2022",
@@ -35,7 +35,7 @@ const MILESTONES = [
     quarter: "Q2",
     color: "#8B5CF6",
     title: "Cybersecurity Practice",
-    body: "Established a dedicated cybersecurity practice offering penetration testing, security audits, and 24/7 monitoring — responding to rising demand from financial sector clients.",
+    body: "Established a dedicated cybersecurity practice offering penetration testing, security audits, and 24/7 monitoring, responding to rising demand from financial sector clients.",
   },
   {
     year: "2023",
@@ -49,14 +49,14 @@ const MILESTONES = [
     quarter: "Q2",
     color: "#F59E0B",
     title: "Cloud & AI Services",
-    body: "Launched cloud migration and AI integration services — helping clients move to scalable infrastructure and leverage intelligent automation across their operations.",
+    body: "Launched cloud migration and AI integration services, helping clients move to scalable infrastructure and leverage intelligent automation across their operations.",
   },
   {
     year: "2024",
     quarter: "Q4",
     color: "#EF4444",
     title: "50+ Clients Milestone",
-    body: "Surpassed 50 active client relationships across Nigeria, the UK, and Canada — cementing Tekktopia's reputation as a trusted long-term tech partner.",
+    body: "Surpassed 50 active client relationships across Nigeria, the UK, and Canada, cementing Tekktopia's reputation as a trusted long-term tech partner.",
   },
   {
     year: "2025",
@@ -149,7 +149,7 @@ export default function TimelineSection() {
           </h2>
           <p className="tl-sub mt-5 mx-auto max-w-lg"
             style={{ fontSize: "clamp(13px,1.4vw,15px)", color: isLight ? "rgba(15,23,42,0.48)" : "rgba(255,255,255,0.48)", lineHeight: 1.8, fontWeight: 300 }}>
-            Every milestone is a testament to the trust our clients place in us — and the relentless drive of the team behind every delivery.
+            Every milestone is a testament to the trust our clients place in us, and the relentless drive of the team behind every delivery.
           </p>
         </div>
 
@@ -166,7 +166,7 @@ export default function TimelineSection() {
               return (
                 <div key={i} className="relative lg:grid lg:grid-cols-2 lg:gap-12 items-center">
 
-                  {/* Dot — center spine */}
+                  {/* Dot, center spine */}
                   <div className="tl-dot hidden lg:flex absolute left-1/2 -translate-x-1/2 z-10 items-center justify-center"
                     style={{ width: 14, height: 14, borderRadius: "50%", background: color, boxShadow: `0 0 18px ${color}88, 0 0 6px ${color}` }} />
 
@@ -185,7 +185,6 @@ export default function TimelineSection() {
                     }}
                   >
                     {/* Bottom accent line */}
-                    <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 2, background: `linear-gradient(to right, transparent, ${color}55, transparent)` }} />
 
                     {/* Year + quarter badge */}
                     <div className="flex items-center gap-3 mb-4">

@@ -23,7 +23,7 @@ export const TEAM = [
   // },
   {
     name: "Ireoluwa Adeoluwa",
-    role: "Chief Operating Officer",
+    role: "Chief Operations Officer",
     dept: "Operations",
     accent: "#3B82F6",
     photo: "/team/ire.jpg",

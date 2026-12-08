@@ -28,7 +28,7 @@ const SERVICE_LINKS = [
   { label: "IT Support",            href: "/services/it-support"              },
   { label: "Mobile & Web Dev",      href: "/services/mobile-web-development"  },
   { label: "Product Design",        href: "/services/product-design"          },
-  { label: "M365 Provisioning",     href: "/services/m365"                    },
+  { label: "Microsoft 365",     href: "/services/m365"                    },
   { label: "IT Consultancy",        href: "/services/consultancy"             },
   { label: "Brand & Digital Marketing", href: "/services/digital-marketing" },
 ];
@@ -223,17 +223,6 @@ export default function Navigation() {
                           transform: servicesOpen ? "rotate(180deg)" : "rotate(0deg)",
                         }}
                       />
-                      {active && (
-                        <span
-                          className="absolute bottom-1 left-1/2 -translate-x-1/2"
-                          style={{
-                            width: 4, height: 4, borderRadius: "50%",
-                            background: isLight ? "#3B82F6" : "#F97316",
-                            boxShadow: isLight ? "0 0 6px rgba(59,130,246,0.7)" : "0 0 6px rgba(249,115,22,0.7)",
-                            display: "block",
-                          }}
-                        />
-                      )}
                     </Link>
 
                     {/* ── Dropdown panel ── */}
@@ -322,19 +311,6 @@ export default function Navigation() {
                                 e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.6)" : "rgba(255,255,255,0.65)";
                               }}
                             >
-                              {/* Dot accent */}
-                              <span
-                                style={{
-                                  width: 5,
-                                  height: 5,
-                                  borderRadius: "50%",
-                                  background: isLight ? "#3B82F6" : "#F97316",
-                                  opacity: 0.5,
-                                  flexShrink: 0,
-                                  transition: "opacity 0.15s",
-                                }}
-                                className="group-hover:opacity-100"
-                              />
                               {label}
                             </Link>
                           ))}
@@ -407,23 +383,12 @@ export default function Navigation() {
                   }}
                 >
                   {link.name}
-                  {active && (
-                    <span 
-                      className="absolute bottom-1 left-1/2 -translate-x-1/2" 
-                      style={{
-                        width: 4, height: 4, borderRadius: "50%",
-                        background: isLight ? "#3B82F6" : "#F97316",
-                        boxShadow: isLight ? "0 0 6px rgba(59,130,246,0.7)" : "0 0 6px rgba(249,115,22,0.7)",
-                        display: "block",
-                      }} 
-                    />
-                  )}
                 </Link>
               );
             })}
           </nav>
 
-          {/* ── Right side — CTA + hamburger ───────────────────────────── */}
+          {/* ── Right side, CTA + hamburger ───────────────────────────── */}
           <div className="flex items-center gap-3 shrink-0">
             {/* Desktop CTA */}
             <Link
@@ -550,7 +515,7 @@ export default function Navigation() {
               {NAV_LINKS.map((link) => {
                 const active = isActive(link.href);
 
-                // ── Services — accordion row ──────────────────────────────
+                // ── Services, accordion row ──────────────────────────────
                 if (link.hasDropdown) {
                   return (
                     <div key={link.name} className="mob-link flex flex-col">
@@ -586,7 +551,7 @@ export default function Navigation() {
                         />
                       </button>
 
-                      {/* Sub-links — expands directly below */}
+                      {/* Sub-links, expands directly below */}
                       {mobileServicesOpen && (
                         <div
                           className="flex flex-col gap-0.5 mt-1 mb-1 ml-3 pl-3"
@@ -608,13 +573,6 @@ export default function Navigation() {
                                 e.currentTarget.style.background = "transparent";
                               }}
                             >
-                              <span
-                                style={{
-                                  width: 4, height: 4, borderRadius: "50%",
-                                  background: isLight ? "#3B82F6" : "#F97316", 
-                                  opacity: 0.6, flexShrink: 0,
-                                }}
-                              />
                               {label}
                             </Link>
                           ))}
@@ -671,17 +629,6 @@ export default function Navigation() {
                     }}
                   >
                     <span>{link.name}</span>
-                    {active && (
-                      <span
-                        style={{
-                          width: 6, height: 6, borderRadius: "50%",
-                          background: isLight ? "#3B82F6" : "#F97316",
-                          boxShadow: isLight ? "0 0 8px rgba(59,130,246,0.7)" : "0 0 8px rgba(249,115,22,0.7)",
-                          display: "inline-block",
-                          flexShrink: 0,
-                        }}
-                      />
-                    )}
                   </Link>
                 );
               })}

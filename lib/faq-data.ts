@@ -17,11 +17,11 @@ export const FAQ_ITEMS = [
       },
       {
         q: "Do you provide IT support for businesses in Lagos and other Nigerian cities?",
-        a: "Yes. We provide managed IT support and helpdesk services for companies in Lagos and across Nigeria — remote support for every location, and on-site support where it is needed. Support plans include monitoring, device management, Microsoft 365 administration and security.",
+        a: "Yes. We provide managed IT support and helpdesk services for companies in Lagos and across Nigeria, remote support for every location, and on-site support where it is needed. Support plans include monitoring, device management, Microsoft 365 administration and security.",
       },
       {
         q: "How do I get started with Tekktopia?",
-        a: "The easiest first step is to reach out via our Contact page. Describe your challenge or project idea and one of our team members will respond within one business day to arrange a discovery call — completely free and with no obligation.",
+        a: "The easiest first step is to reach out via our Contact page. Describe your challenge or project idea and one of our team members will respond within one business day to arrange a discovery call, completely free and with no obligation.",
       },
     ],
   },
@@ -30,7 +30,7 @@ export const FAQ_ITEMS = [
     questions: [
       {
         q: "Can you build a custom web or mobile application for my business?",
-        a: "Absolutely. Custom software is one of our core offerings. We handle the full lifecycle — requirements gathering, UX design, development, testing, deployment, and ongoing support. We work across web, iOS, and Android platforms.",
+        a: "Absolutely. Custom software is one of our core offerings. We handle the full lifecycle, requirements gathering, UX design, development, testing, deployment, and ongoing support. We work across web, iOS, and Android platforms.",
       },
       {
         q: "Do you offer ongoing IT support after a project is delivered?",
@@ -42,7 +42,7 @@ export const FAQ_ITEMS = [
       },
       {
         q: "Do you provide Microsoft 365 setup and management?",
-        a: "Yes. We provision, configure, and manage Microsoft 365 environments — covering Exchange Online, Teams, SharePoint, OneDrive, Intune device management, and security policies. We also assist with licencing optimisation.",
+        a: "Yes. We provision, configure, and manage Microsoft 365 environments, covering Exchange Online, Teams, SharePoint, OneDrive, Intune device management, and security policies. We also assist with licencing optimisation.",
       },
     ],
   },
@@ -55,7 +55,7 @@ export const FAQ_ITEMS = [
       },
       {
         q: "Do you work with startups and small businesses?",
-        a: "Very much so. We work with organisations of all sizes — from early-stage startups needing their first MVP to established enterprises modernising legacy systems. We scale our approach and pricing to what makes sense for your stage.",
+        a: "Very much so. We work with organisations of all sizes, from early-stage startups needing their first MVP to established enterprises modernising legacy systems. We scale our approach and pricing to what makes sense for your stage.",
       },
       {
         q: "How long does a typical project take?",

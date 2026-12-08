@@ -81,7 +81,7 @@ export default function ServicePageTemplate({ slug }: { slug: string }) {
               <div className="sp-eyebrow flex items-center gap-3 mb-6">
                 <span style={{ height: 1, width: 24, background: svc.color, display: "block", borderRadius: 99 }} />
                 <span style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.28em", color: isLight ? "rgba(15, 23, 43, 0.45)" : "rgba(255,255,255,0.45)" }}>
-                  {svc.num} — Our Services
+                  {svc.num} · Our Services
                 </span>
               </div>
 
@@ -208,8 +208,6 @@ export default function ServicePageTemplate({ slug }: { slug: string }) {
                 <div className="hidden lg:block absolute top-10 left-full w-5 h-px z-10"
                   style={{ background: `linear-gradient(to right,${svc.color}44,transparent)` }} />
               )}
-              <div className="absolute top-0 left-0 right-0 h-0.5 rounded-t-2xl"
-                style={{ background: `linear-gradient(to right,${svc.color},transparent)` }} />
               <span style={{ fontFamily: "monospace", fontSize: 11, color: svc.color, letterSpacing: "0.18em", display: "block", marginBottom: 16 }}>{step}</span>
               <h3 style={{ fontSize: 16, fontWeight: 700, color: isLight ? "#0F172A" : "#fff", marginBottom: 10 }}>{title}</h3>
               <p style={{ fontSize: 13.5, color: isLight ? "rgba(15,23,42,0.58)" : "rgba(255,255,255,0.58)", lineHeight: 1.75, fontWeight: 300 }}>{body}</p>
@@ -269,7 +267,7 @@ function Section({ label, color, alt, children }: {
       }} />
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12">
         <p style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.28em", color: color, opacity: 0.8, marginBottom: 32 }}>
-          — {label}
+          {label}
         </p>
         {children}
       </div>
@@ -323,8 +321,6 @@ function FeatureCard({ title, body, color, index }: { title: string; body: strin
         e.currentTarget.style.transform = "none";
       }}
     >
-      <div className="absolute top-0 left-0 right-0 h-0.5 rounded-t-2xl"
-        style={{ background: `linear-gradient(to right,${color}66,transparent)` }} />
       <CheckCircle2 style={{ width: 22, height: 22, color, marginBottom: 16 }} />
       <h3 style={{ fontSize: 15, fontWeight: 700, color: isLight ? "#0F172A" : "#fff", marginBottom: 8, letterSpacing: "-0.01em" }}>{title}</h3>
       <p style={{ fontSize: 13.5, color: isLight ? "rgba(15, 23, 42, 0.58)" : "rgba(255,255,255,0.58)", lineHeight: 1.75, fontWeight: 300 }}>{body}</p>

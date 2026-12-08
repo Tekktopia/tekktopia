@@ -13,7 +13,7 @@ const VALUES = [
   {
     num: "01", icon: Zap,        color: "#F97316", glow: "rgba(249,115,22,0.10)",
     title: "Velocity",
-    body:  "Speed is a feature. We move fast, iterate quickly, and deliver results in days — not months — without sacrificing quality.",
+    body:  "Speed is a feature. We move fast, iterate quickly, and deliver results in days, not months, without sacrificing quality.",
   },
   {
     num: "02", icon: Shield,     color: "#F97316", glow: "rgba(249,115,22,0.10)",
@@ -28,12 +28,12 @@ const VALUES = [
   {
     num: "04", icon: TrendingUp, color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Excellence",
-    body:  "We hold ourselves to the highest standards — every line of code, every design decision, every support interaction.",
+    body:  "We hold ourselves to the highest standards, every line of code, every design decision, every support interaction.",
   },
   {
     num: "05", icon: Lightbulb,  color: "#3B82F6", glow: "rgba(59,130,246,0.10)",
     title: "Innovation",
-    body:  "We stay curious, embrace new technologies, and challenge assumptions — because standing still is moving backwards.",
+    body:  "We stay curious, embrace new technologies, and challenge assumptions, because standing still is moving backwards.",
   },
   {
     num: "06", icon: Heart,      color: "#F97316", glow: "rgba(249,115,22,0.10)",
@@ -80,8 +80,7 @@ export default function ValuesSection() {
       })
         .to(card,  { autoAlpha: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.65, ease: "power3.out" })
         .to(icon,  { autoAlpha: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.8)" }, "-=0.35")
-        .to(title, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power3.out" }, "-=0.25")
-        .to(line,  { scaleX: 1, duration: 0.55, ease: "power2.inOut" }, "-=0.25");
+        .to(title, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power3.out" }, "-=0.25");
 
       card.addEventListener("mouseenter", () => {
         gsap.to(card, { y: -6, duration: 0.3, ease: "power2.out" });
@@ -169,7 +168,6 @@ export default function ValuesSection() {
               </span>
 
               {/* Bottom line */}
-              <div className="vl-line" style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 2, background: `linear-gradient(to right, transparent, ${color}55, transparent)` }} />
 
               {/* Icon */}
               <div className="vl-icon" style={{

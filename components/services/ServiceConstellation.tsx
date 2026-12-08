@@ -25,7 +25,7 @@ const BDATA: [number, number, number, number, number][] = [
 
 const ISO = Math.PI / 6;
 
-/** Deterministic hash — keeps window patterns stable across frames */
+/** Deterministic hash, keeps window patterns stable across frames */
 function hash(a: number, b: number, c: number): number {
   let h = (((a * 2654435761) ^ (b * 2246822519) ^ (c * 3266489917)) & 0xffffffff) >>> 0;
   h ^= h >>> 16;
@@ -274,7 +274,7 @@ export default function ServiceConstellation() {
       const armD = proj(bx - 0.07, h + 1.05, bz);
       ctx.beginPath(); ctx.moveTo(armC.sx, armC.sy); ctx.lineTo(armD.sx, armD.sy); ctx.stroke();
 
-      // Aviation light — blinks using real-time sine
+      // Aviation light, blinks using real-time sine
       const pulse = 0.4 + 0.6 * Math.abs(Math.sin(Date.now() / 780));
       // Soft glow
       const lg = ctx.createRadialGradient(tip.sx, tip.sy, 0, tip.sx, tip.sy, 8);

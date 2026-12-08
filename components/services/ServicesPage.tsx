@@ -82,22 +82,21 @@ export default function ServicesPage() {
 
             <p className="svp-sub mt-6 mx-auto max-w-2xl"
               style={{ fontSize: "clamp(14px,1.5vw,17px)", color: isLight ? "rgba(15, 23, 42, 0.55)" : "rgba(255,255,255,0.55)", fontWeight: 300, lineHeight: 1.85 }}>
-              Ten specialisations. One team. We design, build, secure, and support every layer of your technology — so you can focus on your business.
+              Ten specialisations. One team. We design, build, secure, and support every layer of your technology, so you can focus on your business.
             </p>
 
             {/* Service count pills */}
             <div className="svp-sub flex items-center justify-center gap-4 mt-8 flex-wrap">
               {[
-                { label: "11 Services",         color: "#F97316" },
-                { label: "24/7 Support",         color: "#3B82F6" },
-                { label: "120+ Projects",        color: "#3B82F6" },
-                { label: "Lagos · Canada · UK",  color: "#3B82F6" },
-              ].map(({ label, color }) => (
+                { label: "11 Services" },
+                { label: "Microsoft Partner" },
+                { label: "15+ Projects" },
+                { label: "Lagos · Canada · UK" },
+              ].map(({ label }) => (
                 <div key={label} style={{
                   display: "flex", alignItems: "center", gap: 8, padding: "7px 16px", borderRadius: 99,
                   background: isLight ? "rgba(15, 23, 42, 0.06)" : "rgba(255,255,255,0.04)", border: isLight ? "1px solid rgba(15,23,43,0.10)" : "1px solid rgba(255,255,255,0.08)",
                 }}>
-                  <span style={{ width: 6, height: 6, borderRadius: "50%", background: color, flexShrink: 0 }} />
                   <span style={{ fontSize: 12, color: isLight ? "rgba(15, 23, 42, 0.6)" : "rgba(255,255,255,0.6)", fontFamily: "monospace", letterSpacing: "0.06em" }}>{label}</span>
                 </div>
               ))}
@@ -130,7 +129,6 @@ export default function ServicesPage() {
                     onMouseLeave={() => setHovered(null)}
                   >
                     {/* Colour top line */}
-                    <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, borderRadius: "16px 16px 0 0", background: `linear-gradient(to right,${svc.color}88,transparent)`, opacity: isHovered ? 1 : 0.4, transition: "opacity 0.3s" }} />
 
                     {/* Number */}
                     <span style={{ fontFamily: "monospace", fontSize: 10, letterSpacing: "0.18em", color: svc.color, opacity: 0.7, marginBottom: 20, display: "block" }}>

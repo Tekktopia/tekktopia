@@ -435,7 +435,7 @@ export default function NetworkGlobe() {
     window.addEventListener("touchend", onTouchEnd);
     canvas.style.cursor = "grab";
 
-    // ── Section entrance — fires once, never reverses (fixes scroll-back bug)
+    // ── Section entrance, fires once, never reverses (fixes scroll-back bug)
     gsap.fromTo(sectionRef.current,
       { opacity: 0, y: 30 },
       {
@@ -525,7 +525,7 @@ export default function NetworkGlobe() {
         </h2>
       </div>
 
-      {/* Active connections — top left */}
+      {/* Active connections, top left */}
       <div className="absolute top-10 left-8 xl:left-14 pointer-events-none z-10">
         <p style={{ fontFamily:"monospace", fontSize:8.5, textTransform:"uppercase", letterSpacing:"0.22em", color: isLight ? "rgba(15,23,42,0.6)" : "rgba(255,255,255,0.9)", marginBottom:5 }}>
           Active Connections
@@ -535,7 +535,7 @@ export default function NetworkGlobe() {
         </span>
       </div>
 
-      {/* Packets counter — top right */}
+      {/* Packets counter, top right */}
       <div className="absolute top-10 right-8 xl:right-14 pointer-events-none z-10 text-right">
         <p style={{ fontFamily:"monospace", fontSize:8.5, textTransform:"uppercase", letterSpacing:"0.22em", color: isLight ? "rgba(15,23,42,0.6)" : "rgba(255,255,255,0.9)", marginBottom:5 }}>
           Packets Transmitted
@@ -543,7 +543,7 @@ export default function NetworkGlobe() {
         <span ref={countElRef} style={{ fontFamily:"monospace", fontSize:28, fontWeight:700, color:"#3B82F6", lineHeight:1 }}>0</span>
       </div>
 
-      {/* Legend — bottom left */}
+      {/* Legend, bottom left */}
       <div className="absolute bottom-12 left-8 xl:left-14 z-10 flex flex-col gap-2.5 pointer-events-none">
         {[
           { color:"#F97316", label:"Tekktopia HQ"   },
@@ -560,7 +560,7 @@ export default function NetworkGlobe() {
         ))}
       </div>
 
-      {/* Hint — bottom right on mobile (keeps clear of the bottom-left legend),
+      {/* Hint, bottom right on mobile (keeps clear of the bottom-left legend),
           bottom center on larger screens */}
       <div className="absolute bottom-12 right-6 max-w-[42%] text-right z-10 pointer-events-none sm:left-1/2 sm:right-auto sm:max-w-none sm:-translate-x-1/2 sm:text-center">
         <p style={{ fontFamily:"monospace", fontSize:9, textTransform:"uppercase", letterSpacing:"0.22em", color: isLight ? "rgba(15,23,42,0.5)" : "rgba(255,255,255,0.9)", lineHeight:1.6 }}>

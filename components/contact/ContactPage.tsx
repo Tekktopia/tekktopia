@@ -168,7 +168,7 @@ export default function ContactPage() {
                   fontFamily: "monospace", fontSize: 10, textTransform: "uppercase",
                   letterSpacing: "0.28em", color: isLight ? "#2563EB" : "#F97316", opacity: 0.8, marginBottom: 28,
                 }}>
-                  — Contact details
+                 Contact details
                 </p>
 
                 <div className="flex flex-col gap-4">
@@ -213,13 +213,12 @@ export default function ContactPage() {
                 <div className="ctp-info mt-8 p-5 rounded-2xl"
                   style={{ background: isLight ? "rgba(15, 23, 42, 0.08)" : "rgba(249,115,22,0.06)", border: isLight ? "1px solid rgba(15, 23, 42, 0.18)" : "1px solid rgba(249,115,22,0.18)" }}>
                   <div className="flex items-center gap-2.5 mb-2">
-                    <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#10B981", flexShrink: 0, boxShadow: "0 0 6px #10B98166" }} />
                     <span style={{ fontSize: 11, fontFamily: "monospace", textTransform: "uppercase", letterSpacing: "0.16em", color: "#10B981" }}>
                       Fast response
                     </span>
                   </div>
                   <p style={{ fontSize: 13, color: isLight ? "rgba(15, 23, 42, 0.50)" : "rgba(255,255,255,0.50)", lineHeight: 1.7, fontWeight: 300 }}>
-                    We typically respond within a few hours — never more than one business day.
+                    We typically respond within a few hours, never more than one business day.
                   </p>
                 </div>
               </div>
@@ -234,11 +233,6 @@ export default function ContactPage() {
                 }}
               >
                 {/* Colour top rule */}
-                <div style={{
-                  position: "absolute", top: 0, left: 0, right: 0, height: 2,
-                  borderRadius: "16px 16px 0 0",
-                  background: "linear-gradient(to right,#F97316aa,#3B82F6aa,transparent)",
-                }} />
 
                 {state.succeeded ? (
                   /* ── Success state ── */
@@ -269,7 +263,7 @@ export default function ContactPage() {
                   /* ── Form ── */
                   <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-5">
                     <p style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.22em", color: isLight ? "rgba(15,23,42,0.35)" : "rgba(255,255,255,0.35)", marginBottom: 4 }}>
-                      — Send us a message
+                     Send us a message
                     </p>
 
                     {/* Name + Email row */}

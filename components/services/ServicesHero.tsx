@@ -61,7 +61,6 @@ export default function ServicesHero() {
         {/* Eyebrow */}
         <div className="sh-eyebrow inline-flex items-center gap-2.5 mb-9 px-4 py-2 rounded-full"
           style={{ background: "rgba(249,115,22,0.07)", border: "1px solid rgba(249,115,22,0.2)" }}>
-          <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#F97316", boxShadow: "0 0 8px #F97316", animation: "shPulse 2s infinite", display: "inline-block", flexShrink: 0 }} />
           <span style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.3em", color: "rgba(255,255,255,0.52)" }}>
             What We Do
           </span>
@@ -89,7 +88,7 @@ export default function ServicesHero() {
         {/* Sub */}
         <p className="sh-sub max-w-2xl mb-14"
           style={{ fontSize: "clamp(15px,1.5vw,17px)", color: "rgba(255,255,255,0.48)", fontWeight: 300, lineHeight: 1.8 }}>
-          Ten end-to-end services — from the first line of code to 24/7 managed support.
+          Ten end-to-end services, from the first line of code to 24/7 managed support.
           One team that owns every outcome alongside you.
         </p>
 

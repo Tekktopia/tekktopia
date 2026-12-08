@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 103" role="img" aria-label="Almond &amp; Gavel">
+  <defs>
+    <linearGradient id="ag-bronze" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#B98D59"/>
+      <stop offset="1" stop-color="#7A5B38"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#ag-bronze)">
+    <path d="M22 0h50l-12 47H10z"/>
+    <path d="M73 20h25l-7 27H66z"/>
+    <path d="M6.5 56H35l-6 25H0z"/>
+    <path d="M40 56h50l-12 47H28z"/>
+  </g>
+</svg>

@@ -45,7 +45,7 @@ const sections = [
           When you visit our website we may collect your IP address, browser
           type and version, pages visited, time and date of your visit, and
           referring URL. This is collected through cookies and similar
-          technologies — see our Cookie Policy for more detail.
+          technologies, see our Cookie Policy for more detail.
         </p>
       </div>
     ),
