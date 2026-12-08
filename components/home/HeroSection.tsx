@@ -293,8 +293,15 @@ export default function HeroSection() {
   const mouseRef    = useRef({ x:0, y:0 });
   const badgeRefs   = useRef<(HTMLDivElement|null)[]>([]);
   const wordGlitchMap = useRef<Map<HTMLElement, gsap.core.Timeline>>(new Map());
+  // Words slide up into view on load. Hover and the ambient glitch call
+  // killTweensOf(), which would freeze a word mid-slide (hidden below its line)
+  // if they ran first — e.g. mouse over the headline at load, or a background
+  // tab where the slide-in is paused but timers still fire. So no glitch until
+  // the slide-in has finished.
+  const wordsEntered = useRef(false);
 
   const handleWordEnter = (e: React.MouseEvent<HTMLSpanElement>, color = "#60A5FA") => {
+    if (!wordsEntered.current) return;
     const el = e.currentTarget;
     gsap.killTweensOf(el);
     wordGlitchMap.current.get(el)?.kill();
@@ -312,6 +319,7 @@ export default function HeroSection() {
   };
 
   const handleWordLeave = (e: React.MouseEvent<HTMLSpanElement>) => {
+    if (!wordsEntered.current) return;
     const el = e.currentTarget;
     wordGlitchMap.current.get(el)?.kill();
     wordGlitchMap.current.delete(el);
@@ -339,6 +347,7 @@ export default function HeroSection() {
     const baseColor = isLight ? "#0F172A" : "#ffffff";
 
     const burst = (el: HTMLElement) => {
+      if (!wordsEntered.current) return;          // still sliding in
       if (wordGlitchMap.current.has(el)) return; // hover is driving this one
       gsap.killTweensOf(el);
       el.style.fontStyle = "italic";
@@ -503,6 +512,7 @@ export default function HeroSection() {
       .to(".h-word",  {
         yPercent:0, rotation:0, filter:"blur(0px)",
         duration:1.3, stagger:0.1, ease:"power4.out",
+        onComplete: () => { wordsEntered.current = true; },
       }, 0.65)
       .to(".h-sub",   { opacity:1, y:0, filter:"blur(0px)", duration:1.0 }, 1.1)
       .to(".h-btns",  { opacity:1, y:0, filter:"blur(0px)", duration:0.8 }, 1.3)

@@ -8,7 +8,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
   ArrowUpRight, Code2, Server, ShieldCheck,
   Cloud, BarChart3, Cpu, Smartphone, Palette,
-  LayoutGrid, Lightbulb,
+  LayoutGrid, Lightbulb, Megaphone,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useTheme } from "@/context/ThemeContext";
@@ -86,6 +86,12 @@ const SERVICES: Service[] = [
     desc: "Strategic tech advisory and digital transformation roadmaps. CTO-as-a-Service, tech audits, vendor selection.",
     tags: ["Strategy", "CTO-as-a-Service", "Digital Transformation"],
     href: "/services/consultancy",          color: "#FBBF24", glow: "rgba(251,191,36,0.18)",
+  },
+  {
+    num: "11", icon: Megaphone,   name: "Brand & Digital Marketing",
+    desc: "Brand identity, SEO, email and content marketing, and social media management for businesses in Nigeria.",
+    tags: ["Brand Identity", "SEO", "Social Media"],
+    href: "/services/digital-marketing",    color: "#E879F9", glow: "rgba(232,121,249,0.18)",
   },
 ];
 
@@ -280,7 +286,7 @@ export default function ServicesGrid() {
             </h2>
             <div className="flex items-center gap-4 flex-shrink-0 pb-1">
               <span style={{ fontFamily:"monospace", fontSize:10, textTransform:"uppercase", letterSpacing:"0.2em", color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)" }}>
-                10 Services
+                11 Services
               </span>
               <Link
                 href="/services"

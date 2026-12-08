@@ -47,6 +47,10 @@ export const LOCAL_KEYWORDS = [
   "web development company Lagos",
   "mobile app developers Nigeria",
   "IT consultancy Lagos",
+  "digital marketing agency Lagos",
+  "SEO company in Nigeria",
+  "social media management Lagos",
+  "brand identity design Lagos",
   "Tekktopia",
 ];
 

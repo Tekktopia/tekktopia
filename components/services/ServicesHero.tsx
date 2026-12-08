@@ -99,7 +99,7 @@ export default function ServicesHero() {
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-8">
           {[
-            { num: "10",   label: "Services"         },
+            { num: "11",   label: "Services"         },
             { num: "10+",  label: "Clients Served"   },
             { num: "15+",  label: "Projects Shipped" },
             { num: "24/7", label: "Support & SLA"    },

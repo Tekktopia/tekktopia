@@ -1,6 +1,6 @@
 import {
   Code2, Cloud, ShieldCheck, Cpu, BarChart3,
-  Server, Smartphone, Palette, LayoutGrid, Lightbulb,
+  Server, Smartphone, Palette, LayoutGrid, Lightbulb, Megaphone,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -290,6 +290,33 @@ const SERVICES: ServiceData[] = [
       { step: "04", title: "Implement",     body: "Optional hands-on delivery support to turn recommendations into results." },
     ],
     stack: ["TOGAF", "ITIL", "OKRs", "PRINCE2", "AWS Well-Architected", "DORA Metrics"],
+  },
+  {
+    slug:    "digital-marketing",
+    num:     "11",
+    icon:    Megaphone,
+    name:    "Brand Identity & Digital Marketing",
+    tagline: "Get found. Get remembered.",
+    desc:    "Brand identity, SEO, email and content marketing, and social media management for businesses in Nigeria.",
+    overview:"A good product still needs people to find it and remember it. We shape your brand identity, get your website found on Google and Bing, and keep your audience engaged through email, content and social media, measured by enquiries rather than likes.",
+    color:   "#E879F9",
+    glow:    "rgba(232,121,249,0.18)",
+    tags:    ["Brand Identity", "SEO", "Content Marketing", "Email Marketing", "Social Media"],
+    features: [
+      { title: "Brand Identity",            body: "Logo, colours, typography and brand guidelines, so your business looks the same and recognisable everywhere it appears." },
+      { title: "Search Engine Optimisation", body: "Keyword research, on-page SEO, Google Search Console and Bing setup, Google Business Profile and directory listings, so customers find you when they search." },
+      { title: "Content Marketing",         body: "Website pages, articles and case studies written around what your customers search for and the questions they ask." },
+      { title: "Email Marketing",           body: "Newsletters, campaigns and automated email sequences that keep past and potential customers coming back." },
+      { title: "Social Media Management",   body: "Planning, designing and publishing posts on the platforms your customers use, and replying to comments and messages." },
+      { title: "Clear Reporting",           body: "Monthly reports on search rankings, website visits, email results and enquiries, in plain language." },
+    ],
+    process: [
+      { step: "01", title: "Audit",         body: "We review your brand, website, search visibility and social channels to see what is working and what is missing." },
+      { step: "02", title: "Plan",          body: "Target keywords, content calendar, brand direction and goals agreed with you." },
+      { step: "03", title: "Launch",        body: "Brand assets, SEO fixes, content, emails and social posts go live on schedule." },
+      { step: "04", title: "Measure",       body: "We track rankings, traffic and enquiries every month and adjust the plan based on results." },
+    ],
+    stack: ["Google Search Console", "Bing Webmaster Tools", "Google Business Profile", "Google Analytics", "Mailchimp", "Meta Business Suite", "Canva", "Figma"],
   },
 ];
 

@@ -88,7 +88,7 @@ export default function ServicesPage() {
             {/* Service count pills */}
             <div className="svp-sub flex items-center justify-center gap-4 mt-8 flex-wrap">
               {[
-                { label: "10 Services",         color: "#F97316" },
+                { label: "11 Services",         color: "#F97316" },
                 { label: "24/7 Support",         color: "#10B981" },
                 { label: "120+ Projects",        color: "#3B82F6" },
                 { label: "Lagos · Canada · UK",  color: "#8B5CF6" },

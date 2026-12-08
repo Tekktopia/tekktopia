@@ -29,6 +29,7 @@ const SERVICE_LINKS = [
   { label: "Product Design",        href: "/services/product-design"          },
   { label: "M365 Provisioning",     href: "/services/m365"                    },
   { label: "IT Consultancy",        href: "/services/consultancy"             },
+  { label: "Brand & Digital Marketing", href: "/services/digital-marketing" },
 ];
 
 // ── Wordmark ──────────────────────────────────────────────────────────────────

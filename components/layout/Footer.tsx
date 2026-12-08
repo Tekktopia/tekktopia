@@ -161,6 +161,7 @@ const SERVICE_LINKS = [
   { label: "Product Design", href: "/services/product-design" },
   { label: "AI & Emerging Tech", href: "/services/emerging-tech" },
   { label: "IT Consultancy", href: "/services/consultancy" },
+  { label: "Brand & Digital Marketing", href: "/services/digital-marketing" },
 ];
 
 const COMPANY_LINKS = [

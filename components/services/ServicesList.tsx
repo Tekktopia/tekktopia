@@ -7,7 +7,7 @@ import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
 import {
   ArrowUpRight, Code2, Server, ShieldCheck, Cloud,
-  BarChart3, Cpu, Smartphone, Palette, LayoutGrid, Lightbulb,
+  BarChart3, Cpu, Smartphone, Palette, LayoutGrid, Lightbulb, Megaphone,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -92,6 +92,13 @@ const SERVICES: Service[] = [
     desc: "CTO-as-a-Service, tech audits, and digital transformation roadmaps that hold up now and in three years.",
     tags: ["CTO-as-a-Service", "Tech Audit", "Digital Transformation"],
     href: "/services/consultancy",
+  },
+  {
+    num: "11", icon: Megaphone,
+    name: "Brand Identity & Digital Marketing",
+    desc: "Brand identity, SEO, email and content marketing, and social media management for businesses in Nigeria.",
+    tags: ["Brand Identity", "SEO", "Social Media"],
+    href: "/services/digital-marketing",
   },
 ];
 
