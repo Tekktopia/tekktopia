@@ -12,7 +12,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const TRUST = [
   "15+ Projects Delivered",
-  "98% Client Retention",
+  "10+ Clients Served",
   "2+ Years in Market",
   "24/7 Expert Support",
   "No Lock-in Contracts",

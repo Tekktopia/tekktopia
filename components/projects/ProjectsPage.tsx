@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import Link from "next/link";
 import { CTABanner } from "@/components/home";
 import { useTheme } from "@/context/ThemeContext";
 
@@ -292,8 +293,18 @@ export default function ProjectsPage() {
               </div>
             )}
 
+            <p className="mt-10 text-center">
+              <Link
+                href="/projects/almond-gavel-rent-tracker"
+                className="inline-flex items-center gap-2 font-semibold"
+                style={{ fontSize: 15, color: "#F97316" }}
+              >
+                Read the case study: rent tracking software for Almond &amp; Gavel →
+              </Link>
+            </p>
+
             <p
-              className="mt-14 text-center"
+              className="mt-8 text-center"
               style={{ fontSize: 14, lineHeight: 1.8, color: isLight ? "rgba(15,23,42,0.6)" : "rgba(255,255,255,0.55)" }}
             >
               We also work with{" "}

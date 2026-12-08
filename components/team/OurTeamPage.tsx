@@ -191,7 +191,6 @@ export default function OurTeamPage() {
               {[
                 { label: "4 Core Members", color: "#F97316" },
                 { label: "3 Continents", color: "#3B82F6" },
-                { label: "50+ Years Combined", color: "#10B981" },
                 { label: "Pan-African Mission", color: "#8B5CF6" },
               ].map(({ label, color }) => (
                 <div

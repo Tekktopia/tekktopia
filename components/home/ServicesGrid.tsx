@@ -41,7 +41,7 @@ const SERVICES: Service[] = [
   },
   {
     num: "03", icon: ShieldCheck, name: "Cybersecurity",
-    desc: "Penetration testing, threat monitoring, and enterprise security architecture. SOC2, ISO 27001 compliance.",
+    desc: "Penetration testing, threat monitoring, and security architecture, plus compliance support for ISO 27001, SOC 2 and NDPR.",
     tags: ["Pen Testing", "SIEM", "Zero Trust", "SOC2", "ISO 27001"],
     href: "/services/cybersecurity",        color: "#EF4444", glow: "rgba(239,68,68,0.18)",
   },

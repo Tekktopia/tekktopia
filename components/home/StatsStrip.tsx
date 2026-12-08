@@ -19,8 +19,8 @@ type Stat = {
 };
 
 const stats: Stat[] = [
-  { icon: Briefcase, label: "Projects Delivered",  value: "15+",    sub: "Across 10+ industries",         counter: { from: 0, to: 15, suffix: "+" } },
-  { icon: Users,     label: "Client Satisfaction", value: "98%",    sub: "Post-project reviews",           counter: { from: 0, to: 98, suffix: "%" } },
+  { icon: Briefcase, label: "Projects Delivered",  value: "15+",    sub: "Clients in Nigeria, UK & Canada",         counter: { from: 0, to: 15, suffix: "+" } },
+  { icon: Users,     label: "Clients Served",      value: "10+",    sub: "Startups to established firms",  counter: { from: 0, to: 10, suffix: "+" } },
   { icon: Clock,     label: "Support Response",    value: "< 1 hr", sub: "Guaranteed first response",      counter: { from: 24, to: 1, prefix: "< ", suffix: " hr" } },
   { icon: Trophy,    label: "Uptime Guarantee",    value: "99.9%",  sub: "SLA-backed reliability",         typewriter: true },
 ];

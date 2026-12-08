@@ -14,7 +14,7 @@ const TICKER = [
 ];
 const STATS = [
   { end:15,  suf:"+",    label:"Projects Delivered", icon:FolderOpen  },
-  { end:98,  suf:"%",    label:"Client Retention",   icon:Users       },
+  { end:10,  suf:"+",    label:"Clients Served",     icon:Users       },
   { end:2,   suf:"+",    label:"Years in Market",    icon:CalendarDays },
   { end:24,  suf:"/7",   label:"Expert Support",     icon:Headphones  },
 ];
@@ -39,8 +39,8 @@ const PACKET_PROTOS = [
   { name:"BLOCK", color:"#EF4444", bg:"rgba(239,68,68,0.14)"   },
 ];
 const BADGES = [
-  { icon:Shield,     text:"ISO Compliant",  sub:"Security First",  side:"left",  top:"30%" },
-  { icon:Zap,        text:"42ms avg",       sub:"API Response",    side:"left",  top:"56%" },
+  { icon:Shield,     text:"CAC Registered", sub:"RC 7466800",  side:"left",  top:"30%" },
+  { icon:Zap,        text:"Est. 2024",      sub:"Lagos, Nigeria",    side:"left",  top:"56%" },
   { icon:TrendingUp, text:"99.9% Uptime",   sub:"SLA Guaranteed",  side:"right", top:"28%" },
   { icon:Code2,      text:"15+ Projects",   sub:"Delivered",       side:"right", top:"54%" },
 ];

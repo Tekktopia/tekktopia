@@ -81,7 +81,7 @@ const SERVICES: ServiceData[] = [
     icon:    ShieldCheck,
     name:    "Cybersecurity",
     tagline: "Security that doesn't slow you down.",
-    desc:    "Penetration testing, threat monitoring, and enterprise security architecture. SOC2, ISO 27001 compliance.",
+    desc:    "Penetration testing, threat monitoring, and security architecture, plus compliance support for ISO 27001, SOC 2 and NDPR.",
     overview:"Your security posture is only as strong as its weakest point. We find those points before attackers do — and then harden them. From compliance frameworks to real-time threat detection, we keep your business protected.",
     color:   "#EF4444",
     glow:    "rgba(239,68,68,0.18)",
