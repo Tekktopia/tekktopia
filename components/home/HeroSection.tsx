@@ -42,7 +42,7 @@ const BADGES = [
   { icon:Shield,     text:"ISO Compliant",  sub:"Security First",  side:"left",  top:"30%" },
   { icon:Zap,        text:"42ms avg",       sub:"API Response",    side:"left",  top:"56%" },
   { icon:TrendingUp, text:"99.9% Uptime",   sub:"SLA Guaranteed",  side:"right", top:"28%" },
-  { icon:Code2,      text:"2+ Projects",    sub:"Delivered",       side:"right", top:"54%" },
+  { icon:Code2,      text:"15+ Projects",   sub:"Delivered",       side:"right", top:"54%" },
 ];
 
 // ─── Smooth magnetic wrapper ──────────────────────────────────────────────────

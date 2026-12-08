@@ -11,7 +11,7 @@ import { useTheme } from "@/context/ThemeContext";
 gsap.registerPlugin(ScrollTrigger);
 
 const TRUST = [
-  "2+ Projects Delivered",
+  "15+ Projects Delivered",
   "98% Client Retention",
   "2+ Years in Market",
   "24/7 Expert Support",

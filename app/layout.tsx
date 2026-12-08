@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
@@ -7,22 +7,27 @@ import ScrollProgress from "@/components/ui/ScrollProgress";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { SITE_URL, LOCAL_KEYWORDS, SHARE_IMAGE, siteJsonLd, jsonLdString } from "@/lib/seo";
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
+// Fonts ship with the site (app/fonts, latin variable files, SIL OFL) instead of
+// next/font/google: Vercel's builds kept failing when Google Fonts timed out.
+const spaceGrotesk = localFont({
+  src: "./fonts/space-grotesk-latin-wght-normal.woff2",
   variable: "--font-space-grotesk",
-  weight: ["300", "400", "500", "600", "700"],
+  weight: "300 700",
+  display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: "./fonts/inter-latin-wght-normal.woff2",
   variable: "--font-inter",
-  weight: ["300", "400", "500", "600", "700"],
+  weight: "100 900",
+  display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
+const jetbrainsMono = localFont({
+  src: "./fonts/jetbrains-mono-latin-wght-normal.woff2",
   variable: "--font-jetbrains-mono",
-  weight: ["400", "500", "700"],
+  weight: "100 800",
+  display: "swap",
 });
 
 const SHARE_TITLE = "Tekktopia | Tech Company in Lagos, Nigeria";
