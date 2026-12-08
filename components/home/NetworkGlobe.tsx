@@ -526,7 +526,7 @@ export default function NetworkGlobe() {
       </div>
 
       {/* Active connections, top left */}
-      <div className="absolute top-10 left-8 xl:left-14 pointer-events-none z-10">
+      <div className="absolute top-[150px] left-6 sm:top-10 sm:left-8 xl:left-14 pointer-events-none z-10">
         <p style={{ fontFamily:"monospace", fontSize:8.5, textTransform:"uppercase", letterSpacing:"0.22em", color: isLight ? "rgba(15,23,42,0.6)" : "rgba(255,255,255,0.9)", marginBottom:5 }}>
           Active Connections
         </p>
@@ -536,7 +536,7 @@ export default function NetworkGlobe() {
       </div>
 
       {/* Packets counter, top right */}
-      <div className="absolute top-10 right-8 xl:right-14 pointer-events-none z-10 text-right">
+      <div className="absolute top-[150px] right-6 sm:top-10 sm:right-8 xl:right-14 pointer-events-none z-10 text-right">
         <p style={{ fontFamily:"monospace", fontSize:8.5, textTransform:"uppercase", letterSpacing:"0.22em", color: isLight ? "rgba(15,23,42,0.6)" : "rgba(255,255,255,0.9)", marginBottom:5 }}>
           Packets Transmitted
         </p>
