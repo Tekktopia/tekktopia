@@ -77,7 +77,6 @@ const PRODUCTS: Product[] = [
       "Access control, so only cleared people get in",
       "Certificate and competency checks before anyone mobilises",
     ],
-    live: false,
   },
 ];
 
