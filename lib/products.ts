@@ -7,11 +7,16 @@ export type Product = {
   summary: string;
   points: string[];
   trial?: string;
+  /** False until the product's own site is up: its button asks for a demo instead of linking out. */
+  live?: boolean;
+  /** Anchor on /products, used by the footer. */
+  slug: string;
 };
 
 const PRODUCTS: Product[] = [
   {
     name: "Schoolivio",
+    slug: "schoolivio",
     url: "https://www.schoolivio.com",
     domain: "schoolivio.com",
     category: "School management software",
@@ -27,6 +32,7 @@ const PRODUCTS: Product[] = [
   },
   {
     name: "TopiaDesk",
+    slug: "topiadesk",
     url: "https://www.topiadesk.com",
     domain: "topiadesk.com",
     category: "Customer support & CRM",
@@ -43,6 +49,7 @@ const PRODUCTS: Product[] = [
   },
   {
     name: "CribXpert",
+    slug: "cribxpert",
     url: "https://www.cribxpert.com",
     domain: "cribxpert.com",
     category: "Short-let booking platform",
@@ -54,6 +61,23 @@ const PRODUCTS: Product[] = [
       "Secure online payments",
       "Host tools and an operations admin portal",
     ],
+  },
+  {
+    name: "Apex POB",
+    slug: "apex-pob",
+    url: "https://apex.tekktopia.com",
+    domain: "apex.tekktopia.com",
+    category: "Personnel on board (POB) & site safety",
+    summary:
+      "Know who is on site, where they are and whether they are cleared to be there. Apex POB keeps a live record of everyone on board, so when something goes wrong the emergency response starts with an accurate headcount.",
+    points: [
+      "Time and attendance, with badge or RFID check-in and check-out",
+      "Mustering with a live headcount during an emergency",
+      "Location tracking across the zones of a site",
+      "Access control, so only cleared people get in",
+      "Certificate and competency checks before anyone mobilises",
+    ],
+    live: false,
   },
 ];
 

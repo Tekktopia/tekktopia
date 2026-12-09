@@ -5,9 +5,9 @@ import PRODUCTS from "@/lib/products";
 import { breadcrumbJsonLd, jsonLdString, pageMetadata, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Our Products — Schoolivio, TopiaDesk & CribXpert",
+  title: "Our Products: Schoolivio, TopiaDesk, CribXpert & Apex POB",
   description:
-    "Software built and run by Tekktopia in Lagos: Schoolivio for school management, TopiaDesk for customer support, and CribXpert for short-let bookings.",
+    "Software built and run by Tekktopia in Lagos: Schoolivio for school management, TopiaDesk for customer support and CRM, CribXpert for short-let bookings, and Apex POB for personnel on board and site safety.",
   path: "/products",
   keywords: [
     "school management software Nigeria",
@@ -17,6 +17,10 @@ export const metadata: Metadata = pageMetadata({
     "TopiaDesk",
     "short-let booking Nigeria",
     "CribXpert",
+    "Apex POB",
+    "POB system Nigeria",
+    "personnel on board software",
+    "mustering and headcount software",
     "Tekktopia products",
   ],
 });
@@ -31,7 +35,7 @@ const jsonLd = {
     ...PRODUCTS.map(p => ({
       "@type": "SoftwareApplication",
       name: p.name,
-      url: p.url,
+      ...(p.live === false ? {} : { url: p.url }),
       applicationCategory: p.category,
       operatingSystem: "Web",
       description: p.summary,
@@ -52,26 +56,35 @@ export default function ProductsPage() {
         <p className="mb-5 font-mono text-xs uppercase tracking-[0.26em] text-orange">Built and run by Tekktopia</p>
         <h1 className="font-display text-4xl font-black leading-[1.05] tracking-tight sm:text-6xl">Our products</h1>
         <p className={`mt-6 max-w-3xl text-lg leading-relaxed ${muted}`}>
-          Besides building software for clients, we build and run our own. These products are live and in use today.
+          Besides building software for clients, we build and run our own.
         </p>
       </section>
 
       <section className="mx-auto max-w-5xl space-y-6 px-4 pb-28 sm:px-6">
         {PRODUCTS.map(p => (
-          <article key={p.name} className={card}>
+          <article key={p.name} id={p.slug} className={`${card} scroll-mt-28`}>
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
                 <p className={`text-xs font-semibold uppercase tracking-[0.18em] ${muted}`}>{p.category}</p>
                 <h2 className="mt-2 font-display text-3xl font-black tracking-tight">{p.name}</h2>
               </div>
-              <a
-                href={p.url}
-                target="_blank"
-                rel="noopener"
-                className="inline-flex items-center gap-2 rounded-xl bg-blue px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-light"
-              >
-                Visit {p.domain} <ArrowUpRight className="h-4 w-4" />
-              </a>
+              {p.live === false ? (
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-light"
+                >
+                  Request a demo <ArrowUpRight className="h-4 w-4" />
+                </Link>
+              ) : (
+                <a
+                  href={p.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-light"
+                >
+                  Visit {p.domain} <ArrowUpRight className="h-4 w-4" />
+                </a>
+              )}
             </div>
             <p className={`mt-4 max-w-3xl leading-relaxed ${muted}`}>{p.summary}</p>
             <ul className="mt-5 grid gap-2 sm:grid-cols-2">
