@@ -9,17 +9,35 @@ import {
   FaXTwitter,
   FaInstagram,
 } from "react-icons/fa6";
-import { useForm, ValidationError } from "@formspree/react";
 import { useTheme } from "@/context/ThemeContext";
 
-// ─── Replace with your Formspree newsletter form ID ───────────────────────────
-// 1. Go to formspree.io → New Form → name it "Newsletter"
-// 2. Copy the 8-char ID from the URL (e.g. formspree.io/f/xabcdefg → "xabcdefg")
-const NEWSLETTER_FORM_ID = "mojrvwyy";
-// ─────────────────────────────────────────────────────────────────────────────
+// Sign-ups go to Tekktopia's TopiaDesk workspace through app/api/subscribe.
+type SubscribeState = { submitting: boolean; succeeded: boolean; error: string | null };
+
+function useSubscribe() {
+  const [state, setState] = useState<SubscribeState>({ submitting: false, succeeded: false, error: null });
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    setState({ submitting: true, succeeded: false, error: null });
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: data.get("email"), company: data.get("company") }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(body.error || "Something went wrong. Please try again.");
+      setState({ submitting: false, succeeded: true, error: null });
+    } catch (err) {
+      setState({ submitting: false, succeeded: false, error: (err as Error).message });
+    }
+  };
+  return [state, handleSubmit] as const;
+}
 
 function NewsletterForm() {
-  const [state, handleSubmit] = useForm(NEWSLETTER_FORM_ID);
+  const [state, handleSubmit] = useSubscribe();
   const { theme } = useTheme();
   const isLight = theme === "light";
 
@@ -86,12 +104,8 @@ function NewsletterForm() {
         }
       />
 
-      <ValidationError
-        prefix="Email"
-        field="email"
-        errors={state.errors}
-        style={{ fontSize: 11, color: "#EF4444", fontFamily: "monospace" }}
-      />
+      {/* Hidden from people; bots fill it in and get ignored. */}
+      <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, width: 1, height: 1, opacity: 0 }} />
 
       <button
         type="submit"
@@ -134,7 +148,7 @@ function NewsletterForm() {
         )}
       </button>
 
-      {state.errors && Object.keys(state.errors).length > 0 && !state.submitting && (
+      {state.error && !state.submitting && (
         <p
           style={{
             fontSize: 11,
@@ -143,7 +157,7 @@ function NewsletterForm() {
             marginTop: 2,
           }}
         >
-          Something went wrong. Please try again.
+          {state.error}
         </p>
       )}
     </form>
