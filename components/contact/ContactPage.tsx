@@ -1,9 +1,9 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
+import type { FormEvent } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
-import { useForm, ValidationError } from "@formspree/react";
 import {
   Mail, Phone, MapPin, Clock,
   Send, CheckCircle, ArrowUpRight,
@@ -11,11 +11,30 @@ import {
 import { useTheme } from "@/context/ThemeContext";
 import Link from "next/link";
 
-// ─── Replace with your Formspree form ID ──────────────────────────────────────
-// Create a free form at https://formspree.io → copy the 8-char ID from the
-// endpoint URL (e.g. https://formspree.io/f/xpwzgkdo → ID is "xpwzgkdo")
-const FORMSPREE_ID = "maqvnwqb";
-// ──────────────────────────────────────────────────────────────────────────────
+// Enquiries become leads in Tekktopia's TopiaDesk (app/api/enquiry), which emails support@.
+type EnquiryState = { submitting: boolean; succeeded: boolean; error: string | null };
+
+function useEnquiry(form: string) {
+  const [state, setState] = useState<EnquiryState>({ submitting: false, succeeded: false, error: null });
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(e.currentTarget).entries());
+    setState({ submitting: true, succeeded: false, error: null });
+    try {
+      const res = await fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...data, form }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(body.error || "Something went wrong. Please try again.");
+      setState({ submitting: false, succeeded: true, error: null });
+    } catch (err) {
+      setState({ submitting: false, succeeded: false, error: (err as Error).message });
+    }
+  };
+  return [state, handleSubmit] as const;
+}
 
 const CONTACT_INFO = [
   {
@@ -67,7 +86,7 @@ export default function ContactPage() {
   const isLight = theme === "light";
 
   const pageRef  = useRef<HTMLElement>(null);
-  const [state, handleSubmit] = useForm(FORMSPREE_ID);
+  const [state, handleSubmit] = useEnquiry("tekktopia-contact");
 
   useGSAP(() => {
     gsap.set(".ctp-eyebrow", { autoAlpha: 0, y: 16 });
@@ -261,7 +280,8 @@ export default function ContactPage() {
                   </div>
                 ) : (
                   /* ── Form ── */
-                  <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-5">
+                  <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+                    <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, width: 1, height: 1, opacity: 0 }} />
                     <p style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.22em", color: isLight ? "rgba(15,23,42,0.35)" : "rgba(255,255,255,0.35)", marginBottom: 4 }}>
                      Send us a message
                     </p>
@@ -341,8 +361,6 @@ export default function ContactPage() {
                         onFocus={e => (e.currentTarget.style.borderColor = isLight ? "rgba(15,23,42,0.45)" : "rgba(249,115,22,0.55)")}
                         onBlur={e  => (e.currentTarget.style.borderColor = isLight ? "rgba(15,23,42,0.10)" : "rgba(255,255,255,0.10)")}
                       />
-                      <ValidationError field="message" prefix="Message" errors={state.errors}
-                        className="text-red-400 text-xs mt-0.5" />
                     </div>
 
                     {/* Submit */}
@@ -377,6 +395,10 @@ export default function ContactPage() {
                       <Send className="w-4 h-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                       {state.submitting ? "Sending…" : "Send message"}
                     </button>
+
+                    {state.error && !state.submitting && (
+                      <p className="text-red-400 text-xs text-center">{state.error}</p>
+                    )}
 
                     <p style={{ fontSize: 11, color: isLight ? "rgba(15,23,42,0.25)" : "rgba(255,255,255,0.25)", textAlign: "center", fontFamily: "monospace" }}>
                       We&apos;ll never share your information with third parties.
@@ -432,12 +454,6 @@ function Field({
         }}
         onFocus={e => (e.currentTarget.style.borderColor = isLight ? "rgba(15,23,42,0.45)" : "rgba(249,115,22,0.55)")}
         onBlur={e  => (e.currentTarget.style.borderColor = isLight ? "rgba(15,23,42,0.10)" : "rgba(255,255,255,0.10)")}
-      />
-      <ValidationError
-        field={name}
-        prefix={label}
-        errors={state.errors}
-        className="text-red-400 text-xs mt-0.5"
       />
     </div>
   );
