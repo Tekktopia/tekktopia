@@ -4,12 +4,12 @@
 // service any more (the old Formspree form went to an account nobody here could see).
 //
 // Uses the same Vercel settings as /api/subscribe: TOPIADESK_API_URL, TOPIADESK_API_KEY.
-// The lead source code must exist in TopiaDesk (CRM ▸ Lead Sources): WEBSITE.
+// The lead source code must exist in TopiaDesk (CRM ▸ Lead Sources): WEB, the built-in "Web" source.
 
 import { NextResponse } from "next/server";
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const LEAD_SOURCE = "WEBSITE";
+const LEAD_SOURCE = "WEB";
 
 /** Sites allowed to post here from the browser. */
 const ORIGINS = new Set([
