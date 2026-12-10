@@ -466,11 +466,27 @@ export default function Footer() {
           <ul className="flex flex-col gap-3">
             <li>
               <a
+                href="https://workspace.tekktopia.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  fontSize: 16,
+                  color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)",
+                  transition: "color 0.2s",
+                }}
+                onMouseEnter={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.9)" : "rgba(255,255,255,0.9)")}
+                onMouseLeave={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)")}
+              >
+                Tekktopia Workspace
+              </a>
+            </li>
+            <li>
+              <a
                 href="https://cribxpert.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
-                  fontSize: 13,
+                  fontSize: 16,
                   color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)",
                   transition: "color 0.2s",
                 }}
@@ -481,10 +497,36 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="https://www.topiadesk.com" target="_blank" rel="noopener noreferrer">TopiaDesk</a>
+              <a
+                href="https://www.topiadesk.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  fontSize: 16,
+                  color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)",
+                  transition: "color 0.2s",
+                }}
+                onMouseEnter={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.9)" : "rgba(255,255,255,0.9)")}
+                onMouseLeave={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)")}
+              >
+                TopiaDesk
+              </a>
             </li>
             <li>
-              <a href="https://www.schoolivio.com" target="_blank" rel="noopener noreferrer">Schoolivio</a>
+              <a
+                href="https://www.schoolivio.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  fontSize: 16,
+                  color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)",
+                  transition: "color 0.2s",
+                }}
+                onMouseEnter={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.9)" : "rgba(255,255,255,0.9)")}
+                onMouseLeave={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)")}
+              >
+                Schoolivio
+              </a>
             </li>
           </ul>
         </div>
