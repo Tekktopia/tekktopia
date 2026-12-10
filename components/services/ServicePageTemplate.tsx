@@ -12,7 +12,9 @@ import { useTheme } from "@/context/ThemeContext";
 
 gsap.registerPlugin(ScrollTrigger);
 
-export default function ServicePageTemplate({ slug }: { slug: string }) {
+export type RelatedLink = { label: string; href: string; kind: "Lagos" | "Guide" };
+
+export default function ServicePageTemplate({ slug, related = [] }: { slug: string; related?: RelatedLink[] }) {
   const { theme } = useTheme();
   const isLight = theme === "light";
   const svc = SERVICES.find(s => s.slug === slug)!;
@@ -230,6 +232,36 @@ export default function ServicePageTemplate({ slug }: { slug: string }) {
           ))}
         </div>
       </Section>
+
+      {/* ── Related pages and guides ── */}
+      {related.length > 0 && (
+        <Section label="Further Reading" color={svc.color}>
+          <SectionTitle white="Related" orange="Reading" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">
+            {related.map(link => (
+              <Link key={link.href} href={link.href}
+                className="group flex flex-col p-6 rounded-2xl"
+                style={{
+                  background: isLight ? "rgba(15,23,42,0.04)" : "rgba(255,255,255,0.025)",
+                  border: isLight ? "1px solid rgba(15,23,42,0.08)" : "1px solid rgba(255,255,255,0.07)",
+                  transition: "border-color 0.3s",
+                }}
+                onMouseEnter={e => { e.currentTarget.style.borderColor = svc.color + "66"; }}
+                onMouseLeave={e => { e.currentTarget.style.borderColor = isLight ? "rgba(15,23,42,0.08)" : "rgba(255,255,255,0.07)"; }}
+              >
+                <span style={{ fontFamily: "monospace", fontSize: 10, textTransform: "uppercase", letterSpacing: "0.18em", color: svc.color, marginBottom: 10 }}>
+                  {link.kind === "Lagos" ? "In Lagos" : "Insights"}
+                </span>
+                <span className="flex items-start justify-between gap-3"
+                  style={{ fontSize: 15, fontWeight: 700, lineHeight: 1.45, color: isLight ? "#0F172A" : "#fff" }}>
+                  {link.label}
+                  <ArrowUpRight className="w-4 h-4 shrink-0 mt-0.5 opacity-50 transition-transform group-hover:rotate-45" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </Section>
+      )}
 
       <CTABanner />
     </div>

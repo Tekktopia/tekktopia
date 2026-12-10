@@ -67,27 +67,32 @@ export function pageMetadata({
   description,
   path,
   keywords,
+  publishedTime,
 }: {
   title: string;
   description: string;
   path: string;
   keywords?: string[];
+  /** Set for articles: shares as og:type "article" with this ISO date. */
+  publishedTime?: string;
 }): Metadata {
   const shareTitle = title.includes("Tekktopia") ? title : `${title} | Tekktopia`;
+  const shared = {
+    locale: "en_NG",
+    siteName: "Tekktopia",
+    title: shareTitle,
+    description,
+    url: path,
+    images: [SHARE_IMAGE],
+  };
   return {
     title,
     description,
     keywords: keywords ?? LOCAL_KEYWORDS,
     alternates: { canonical: path },
-    openGraph: {
-      type: "website",
-      locale: "en_NG",
-      siteName: "Tekktopia",
-      title: shareTitle,
-      description,
-      url: path,
-      images: [SHARE_IMAGE],
-    },
+    openGraph: publishedTime
+      ? { ...shared, type: "article", publishedTime, authors: [BUSINESS.name] }
+      : { ...shared, type: "website" },
     twitter: {
       card: "summary_large_image",
       title: shareTitle,
@@ -97,7 +102,7 @@ export function pageMetadata({
   };
 }
 
-const ORG_ID = `${SITE_URL}/#organization`;
+export const ORG_ID = `${SITE_URL}/#organization`;
 
 const address = {
   "@type": "PostalAddress",

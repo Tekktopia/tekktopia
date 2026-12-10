@@ -15,6 +15,7 @@ const NAV_LINKS = [
   { name: "Services", href: "/services", hasDropdown: true },
   { name: "Products", href: "/products" },
   { name: "Projects", href: "/projects" },
+  { name: "Insights", href: "/insights" },
   { name: "Careers",  href: "/careers"  },
   { name: "Our Team", href: "/team"     },
 ];
@@ -194,7 +195,7 @@ export default function Navigation() {
           </Link>
 
           {/* ── Desktop nav ────────────────────────────────────────────── */}
-          <nav className="hidden md:flex items-center gap-0.5" aria-label="Main navigation">
+          <nav className="hidden xl:flex items-center gap-0.5" aria-label="Main navigation">
             {NAV_LINKS.map((link) => {
               const active = isActive(link.href);
 
@@ -399,7 +400,7 @@ export default function Navigation() {
             {/* Desktop CTA */}
             <Link
               href="/contact"
-              className="hidden md:inline-flex group items-center gap-2 font-semibold text-sm text-white px-5 py-2.5 rounded-full"
+              className="hidden xl:inline-flex group items-center gap-2 font-semibold text-sm text-white px-5 py-2.5 rounded-full"
               style={{ 
                 background: "linear-gradient(135deg,#F97316,#EA6A00)", 
                 boxShadow: "0 0 0 1px rgba(249,115,22,0.3),0 4px 18px rgba(249,115,22,0.2)", 
@@ -452,7 +453,7 @@ export default function Navigation() {
               onClick={() => menuOpen ? closeMenu() : openMenu()}
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
-              className="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-xl transition-all duration-200"
+              className="xl:hidden flex flex-col justify-center items-center w-10 h-10 rounded-xl transition-all duration-200"
               style={{
                 background: menuOpen
                   ? (isLight ? "rgba(59,130,246,0.1)" : "rgba(249,115,22,0.1)")
@@ -490,7 +491,7 @@ export default function Navigation() {
           {/* Backdrop */}
           <div
             ref={backdropRef}
-            className="md:hidden fixed inset-0 z-40"
+            className="xl:hidden fixed inset-0 z-40"
             style={{ background: "rgba(0,0,0,0.6)", backdropFilter: "blur(4px)" }}
             onClick={closeMenu}
           />
@@ -498,7 +499,7 @@ export default function Navigation() {
           {/* Drawer */}
           <div
             ref={mobileRef}
-            className="md:hidden fixed top-17 left-0 right-0 z-50"
+            className="xl:hidden fixed top-17 left-0 right-0 z-50"
             style={{
               // Scroll inside the menu when it is taller than the screen (Services open),
               // instead of scrolling the page behind it.
