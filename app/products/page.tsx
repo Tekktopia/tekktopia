@@ -5,11 +5,15 @@ import PRODUCTS from "@/lib/products";
 import { breadcrumbJsonLd, jsonLdString, pageMetadata, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Our Products: Schoolivio, TopiaDesk, CribXpert & Apex POB",
+  title: "Our Products: Tekktopia Workspace, Schoolivio, TopiaDesk, CribXpert & Apex POB",
   description:
-    "Software built and run by Tekktopia in Lagos: Schoolivio for school management, TopiaDesk for customer support and CRM, CribXpert for short-let bookings, and Apex POB for personnel on board and site safety.",
+    "Software built and run by Tekktopia in Lagos: Tekktopia Workspace for business email, chat and meetings, Schoolivio for school management, TopiaDesk for customer support and CRM, CribXpert for short-let bookings, and Apex POB for personnel on board and site safety.",
   path: "/products",
   keywords: [
+    "Tekktopia Workspace",
+    "business email Nigeria",
+    "business email on your own domain",
+    "team chat and video meetings",
     "school management software Nigeria",
     "Schoolivio",
     "customer support software Nigeria",

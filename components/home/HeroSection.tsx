@@ -646,7 +646,7 @@ export default function HeroSection() {
         {/* Sub-copy */}
         <p className="h-sub max-w-[600px] leading-relaxed mb-14"
           style={{ fontSize:"clamp(15px,1.7vw,17px)", color: isLight ? "rgba(15,23,42,0.55)" : "rgba(255,255,255,0.42)", fontWeight:300, lineHeight:1.75 }}>
-          Tekktopia is a Lagos technology company and Microsoft partner. We build custom software and apps, run IT support, cloud and Microsoft 365 for businesses, and make our own products: Schoolivio, TopiaDesk, CribXpert and Apex POB.
+          Tekktopia is a Lagos technology company and Microsoft partner. We build custom software and apps, run IT support, cloud and Microsoft 365 for businesses, and make our own products: Tekktopia Workspace, Schoolivio, TopiaDesk, CribXpert and Apex POB.
         </p>
 
         {/* CTA buttons */}

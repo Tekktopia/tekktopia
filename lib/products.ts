@@ -15,6 +15,22 @@ export type Product = {
 
 const PRODUCTS: Product[] = [
   {
+    name: "Tekktopia Workspace",
+    slug: "tekktopia-workspace",
+    url: "https://workspace.tekktopia.com",
+    domain: "workspace.tekktopia.com",
+    category: "Email, chat & meetings for your whole team",
+    summary:
+      "Business email on your own domain, chat, video meetings, calendar, files and planning in one suite, at one flat price for your whole organisation. Add as many people as you like: you pay for storage, not per person.",
+    points: [
+      "Business email on your own domain, with shared inboxes",
+      "Chat, channels, calls, video meetings and screen sharing",
+      "Calendar, file storage and planner boards for every team",
+      "Unlimited users on every plan, from ₦45,000 a month",
+      "Apps for phones and computers, and it works in Outlook",
+    ],
+  },
+  {
     name: "Schoolivio",
     slug: "schoolivio",
     url: "https://www.schoolivio.com",
