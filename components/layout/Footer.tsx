@@ -486,20 +486,6 @@ export default function Footer() {
             <li>
               <a href="https://www.schoolivio.com" target="_blank" rel="noopener noreferrer">Schoolivio</a>
             </li>
-            <li>
-              <Link
-                href="/products#apex-pob"
-                style={{
-                  fontSize: 13,
-                  color: isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)",
-                  transition: "color 0.2s",
-                }}
-                onMouseEnter={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.9)" : "rgba(255,255,255,0.9)")}
-                onMouseLeave={e => (e.currentTarget.style.color = isLight ? "rgba(15,23,42,0.52)" : "rgba(255,255,255,0.52)")}
-              >
-                Apex POB
-              </Link>
-            </li>
           </ul>
         </div>
 
