@@ -63,15 +63,16 @@ const PARTNERS = [
     logoBg: "rgba(255,255,255,0.9)",
     logoFilter: "none",
   },
-  {
-    name: "Jide Onasile & Co",
-    abbr: "JO",
-    accent: "#3B82F6",
-    desc: "Estate Surveyors",
-    logo: "https://jideonasileandco.com/wp-content/uploads/2023/04/JOC-3D-V5.gif",
-    logoBg: "rgba(255,255,255,0.88)",
-    logoFilter: "none",
-  },
+  // Hidden for now
+  // {
+  //   name: "Jide Onasile & Co",
+  //   abbr: "JO",
+  //   accent: "#3B82F6",
+  //   desc: "Estate Surveyors",
+  //   logo: "https://jideonasileandco.com/wp-content/uploads/2023/04/JOC-3D-V5.gif",
+  //   logoBg: "rgba(255,255,255,0.88)",
+  //   logoFilter: "none",
+  // },
   {
     name: "Liquid Intelligent Technologies",
     abbr: "LI",

@@ -68,7 +68,8 @@ const PROJECTS = [
   },
 ];
 
-const OTHER_CLIENTS = ["Top-Zest Professionals", "Szndpay", "Jide Onasile & Co"];
+// "Jide Onasile & Co" hidden for now
+const OTHER_CLIENTS = ["Top-Zest Professionals", "Szndpay"];
 
 export default function ProjectsPage() {
   const { theme } = useTheme();
