@@ -27,7 +27,7 @@ const PRODUCTS: Product[] = [
       "Chat, channels, calls, video meetings and screen sharing",
       "Calendar, file storage and planner boards for every team",
       "Unlimited users on every plan, from ₦45,000 a month",
-      "Apps for phones and computers, and it works in Outlook",
+      "Apps for phones and computers, and it works with Outlook, Apple Mail and Thunderbird",
     ],
   },
   {
