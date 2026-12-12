@@ -5,7 +5,7 @@ import PRODUCTS from "@/lib/products";
 import { breadcrumbJsonLd, jsonLdString, pageMetadata, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Our Products: Tekktopia Workspace, Schoolivio, TopiaDesk, CribXpert & Apex POB",
+  title: "Our Products | Tekktopia Workspace, Schoolivio, TopiaDesk",
   description:
     "Software built and run by Tekktopia in Lagos: Tekktopia Workspace for business email, chat and meetings, Schoolivio for school management, TopiaDesk for customer support and CRM, CribXpert for short-let bookings, and Apex POB for personnel on board and site safety.",
   path: "/products",
@@ -29,6 +29,25 @@ export const metadata: Metadata = pageMetadata({
   ],
 });
 
+const FAQ = [
+  {
+    q: "Who builds and runs these products?",
+    a: "Tekktopia, a technology company in Lagos, Nigeria. We build and run these products ourselves, using the same engineering we offer to clients.",
+  },
+  {
+    q: "Can I try a product before I pay?",
+    a: "Schoolivio has a 21-day free trial and TopiaDesk a 14-day free trial, with no credit card for either. Tekktopia Workspace is set up on request: ask for a workspace at workspace.tekktopia.com/signup and we will get back to you.",
+  },
+  {
+    q: "How is Tekktopia Workspace priced?",
+    a: "One flat price for your whole organisation, with unlimited users. You pay for storage, from ₦45,000 a month, not per person.",
+  },
+  {
+    q: "Can Tekktopia build a custom product for my business?",
+    a: "Yes. Besides our own products we build custom web apps, mobile apps and enterprise platforms for clients. See our software development service or contact us.",
+  },
+];
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -36,6 +55,14 @@ const jsonLd = {
       { name: "Home", path: "/" },
       { name: "Products", path: "/products" },
     ]),
+    {
+      "@type": "FAQPage",
+      mainEntity: FAQ.map(f => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
     ...PRODUCTS.map(p => ({
       "@type": "SoftwareApplication",
       name: p.name,
@@ -101,6 +128,22 @@ export default function ProductsPage() {
             {p.trial && <p className={`mt-5 text-sm ${muted}`}>{p.trial}, no credit card required.</p>}
           </article>
         ))}
+
+        <section className="pt-10">
+          <h2 className="font-display text-2xl font-black tracking-tight sm:text-3xl">Questions about our products</h2>
+          <div className="mt-6 space-y-4">
+            {FAQ.map(f => (
+              <div key={f.q} className={card}>
+                <h3 className="font-semibold">{f.q}</h3>
+                <p className={`mt-2 leading-relaxed ${muted}`}>{f.a}</p>
+              </div>
+            ))}
+          </div>
+          <p className={`mt-6 text-sm ${muted}`}>
+            Looking for custom software instead? See our{" "}
+            <Link href="/services/software-development" className="font-semibold text-orange hover:underline">software development service</Link>.
+          </p>
+        </section>
 
         <p className={`pt-4 text-center ${muted}`}>
           Want software like this for your business?{" "}
