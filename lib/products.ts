@@ -33,16 +33,18 @@ const PRODUCTS: Product[] = [
   {
     name: "Schoolivio",
     slug: "schoolivio",
-    url: "https://www.schoolivio.com",
+    url: "https://schoolivio.com",
     domain: "schoolivio.com",
     category: "School management software",
     summary:
-      "Run the whole school year in one workspace: admissions, fees, exams, results, timetable, attendance, school email, payroll and accounts, with an AI assistant that handles the busywork.",
+      "School management software for Nigerian schools: admissions, fees, exams, results, timetable, attendance, payroll, accounts and school email in one workspace, with a parent portal, live school bus tracking and an AI assistant that handles the busywork.",
     points: [
       "Admissions from application to enrolment",
       "Fees, payroll (PAYE under the Nigeria Tax Act 2025) and accounts that post themselves",
       "Online exams, results approval and report cards",
-      "School email on your own domain, chat, news and a help desk",
+      "A parent portal for bills, results and school news",
+      "School bus tracking with parent alerts and pick-up codes",
+      "From ₦500,000 a quarter, billed every three months",
     ],
     trial: "21-day free trial",
   },

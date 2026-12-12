@@ -518,7 +518,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://www.schoolivio.com"
+                href="https://schoolivio.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

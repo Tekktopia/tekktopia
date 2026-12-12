@@ -58,7 +58,7 @@ const WORK = [
   },
   {
     title: "Schoolivio",
-    body: "Our school management software: admissions, fees, exams, results, timetable, attendance, payroll and accounts in one workspace.",
+    body: "Our school management software for Nigerian schools: admissions, fees, exams, results, payroll and accounts, with a parent portal and live school bus tracking.",
     href: "/products",
   },
   {

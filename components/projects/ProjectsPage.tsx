@@ -61,7 +61,7 @@ const PROJECTS = [
     client: "Tekktopia",
     category: "Our Products",
     description:
-      "Our school management platform: admissions, fees, exams, results, timetable, attendance, school email, payroll and accounts in one workspace. Live at schoolivio.com.",
+      "Our school management software for Nigerian schools: admissions, fees, exams, results, timetable, attendance, payroll, accounts and school email, with a parent portal and live school bus tracking. Live at schoolivio.com.",
     tags: ["React", "TypeScript", "PostgreSQL", "AI Assistant"],
     color: "#3B82F6",
     year: "Live",
