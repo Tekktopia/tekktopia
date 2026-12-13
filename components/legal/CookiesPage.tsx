@@ -58,8 +58,8 @@ const sections = [
             key={type}
             style={{
               borderRadius: 12,
-              background: "rgba(255,255,255,0.025)",
-              border: "1px solid rgba(255,255,255,0.07)",
+              background: "color-mix(in srgb, var(--foreground) 3%, transparent)",
+              border: "1px solid color-mix(in srgb, var(--foreground) 9%, transparent)",
               padding: "18px 20px",
               borderLeft: `3px solid ${color}`,
             }}
@@ -68,7 +68,7 @@ const sections = [
               style={{
                 fontSize: 13,
                 fontWeight: 600,
-                color: "#fff",
+                color: "var(--foreground)",
                 marginBottom: 8,
                 letterSpacing: "-0.01em",
               }}
@@ -120,7 +120,7 @@ const sections = [
           and some features may become unavailable.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Browser settings:
           </strong>{" "}
           Most browsers allow you to refuse or delete cookies through their
@@ -128,18 +128,18 @@ const sections = [
           help documentation for instructions.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Opt-out tools:
           </strong>{" "}
           For analytics cookies, you can opt out of Google Analytics tracking by
           installing the{" "}
-          <span style={{ color: "rgba(255,255,255,0.5)" }}>
+          <span>
             Google Analytics Opt-out Browser Add-on
           </span>
           .
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Device settings:
           </strong>{" "}
           Mobile devices typically offer controls in their operating system

@@ -31,7 +31,7 @@ const sections = [
           collect automatically when you use our website.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Information you provide:
           </strong>{" "}
           This includes your name, email address, phone number, company name,
@@ -39,7 +39,7 @@ const sections = [
           to our newsletter.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Information collected automatically:
           </strong>{" "}
           When you visit our website we may collect your IP address, browser
@@ -95,14 +95,14 @@ const sections = [
           personal data:
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Contract:
           </strong>{" "}
           Processing necessary to perform a contract with you or take steps at
           your request before entering into one.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Legitimate interests:
           </strong>{" "}
           Processing necessary for our legitimate business interests, such as
@@ -110,14 +110,14 @@ const sections = [
           provided these are not overridden by your rights.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Consent:
           </strong>{" "}
           Where you have given us clear consent to process your personal data for
           a specific purpose, such as subscribing to our newsletter.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Legal obligation:
           </strong>{" "}
           Processing necessary to comply with a legal or regulatory obligation.
@@ -134,7 +134,7 @@ const sections = [
           parties only where necessary to operate our services:
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Service providers:
           </strong>{" "}
           Including our form-handling provider (Formspree), analytics services,
@@ -143,14 +143,14 @@ const sections = [
           purposes we specify.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Legal requirements:
           </strong>{" "}
           We may disclose your data where required by law, court order, or
           government authority.
         </p>
         <p>
-          <strong style={{ color: "rgba(255,255,255,0.75)", fontWeight: 500 }}>
+          <strong style={{ color: "var(--foreground)", fontWeight: 500 }}>
             Business transfers:
           </strong>{" "}
           In the event of a merger, acquisition, or sale of assets, your data
@@ -191,7 +191,7 @@ const sections = [
           </a>
           . We will respond within 30 days. You also have the right to lodge a
           complaint with the Information Commissioner&apos;s Office (ICO) at{" "}
-          <span style={{ color: "rgba(255,255,255,0.5)" }}>ico.org.uk</span>.
+          <span>ico.org.uk</span>.
         </p>
       </div>
     ),
