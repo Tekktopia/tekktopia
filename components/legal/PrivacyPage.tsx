@@ -226,6 +226,58 @@ const sections = [
     ),
   },
   {
+    heading: "Google Drive",
+    body: (
+      <div className="flex flex-col gap-3">
+        <p>
+          Tekktopia Workspace lets you copy files between Tekktopia Drive and
+          your Google Drive. This is optional, and nothing happens until you
+          choose to use it and sign in with Google.
+        </p>
+        <p>
+          We ask only for access to the files you pick in Google&apos;s file
+          chooser and the files Tekktopia itself creates in your Google Drive.
+          We cannot see the rest of your Google Drive.
+        </p>
+        <p>
+          When you import a file, a copy is stored in the Tekktopia folder you
+          choose. It is then handled like any other Tekktopia file: people with
+          access to that folder can see it, and it stays until it is deleted.
+          When you save a file to Google Drive, we send a copy to your Google
+          account, where Google&apos;s privacy policy applies. Your Google
+          sign-in token stays in your browser while the page is open. We do not
+          store it or send it to our servers.
+        </p>
+        <p>
+          We use information received from Google only to provide this copying
+          feature. We do not sell it, use it for advertising or use it to train
+          AI models. Our staff do not read it unless you ask us to, or it is
+          needed for security or to comply with the law. Tekktopia&apos;s use and
+          transfer of information received from Google APIs adheres to the{" "}
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "#F97316", textDecoration: "none" }}
+          >
+            Google API Services User Data Policy
+          </a>, including the Limited Use requirements.
+        </p>
+        <p>
+          You can remove Tekktopia&apos;s access at any time at{" "}
+          <a
+            href="https://myaccount.google.com/permissions"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "#F97316", textDecoration: "none" }}
+          >
+            myaccount.google.com/permissions
+          </a>. Files already copied stay where they are until you delete them.
+        </p>
+      </div>
+    ),
+  },
+  {
     heading: "Changes to This Policy",
     body: (
       <p>
@@ -243,7 +295,7 @@ export default function PrivacyPage() {
     <LegalPage
       eyebrow="Legal"
       title={["Privacy", "Policy."]}
-      lastUpdated="1 May 2025"
+      lastUpdated="13 December 2026"
       intro="This Privacy Policy explains how Tekktopia Limited collects, uses, stores, and shares your personal information when you visit our website or engage with our services. We are committed to protecting your privacy and handling your data in an open and transparent manner in accordance with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018."
       sections={sections}
     />
