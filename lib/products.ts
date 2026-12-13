@@ -21,7 +21,7 @@ const PRODUCTS: Product[] = [
     domain: "workspace.tekktopia.com",
     category: "Email, chat & meetings for your whole team",
     summary:
-      "Business email on your own domain, chat, video meetings, calendar, files and planning in one suite, at one flat price for your whole organisation. Add as many people as you like: you pay for storage, not per person.",
+      "Business email on your own domain, chat, video meetings, calendar, files and planning in one suite, at one flat price for your whole organisation. Add as many people as you like: you pay for storage, not per person. If you choose, it keeps your calendar in step with Google Calendar and copies files to and from Google Drive.",
     points: [
       "Business email on your own domain, with shared inboxes",
       "Chat, channels, calls, video meetings and screen sharing",

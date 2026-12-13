@@ -287,8 +287,8 @@ const sections = [
           you connect your Google account.
         </p>
         <p>
-          We ask for permission to see and change the events on your Google
-          calendars, and for your Google email address so we can show which
+          We ask for permission to see and change the events on Google
+          calendars you own, and for your Google email address so we can show which
           account is connected. Events are copied both ways: their title, time,
           place, description, how they repeat, and whether they are private or
           show you as busy. Guest lists are not copied.
