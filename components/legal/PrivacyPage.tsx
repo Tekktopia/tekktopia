@@ -278,6 +278,59 @@ const sections = [
     ),
   },
   {
+    heading: "Google Calendar",
+    body: (
+      <div className="flex flex-col gap-3">
+        <p>
+          Tekktopia Workspace can keep your Tekktopia calendar and your main
+          Google Calendar the same. This is optional, and nothing happens until
+          you connect your Google account.
+        </p>
+        <p>
+          We ask for permission to see and change the events on your Google
+          calendars, and for your Google email address so we can show which
+          account is connected. Events are copied both ways: their title, time,
+          place, description, how they repeat, and whether they are private or
+          show you as busy. Guest lists are not copied.
+        </p>
+        <p>
+          Events copied from Google are stored with your other Tekktopia events,
+          and colleagues you share your calendar with can see them as they see
+          your other events. So that changes can be carried across while you are
+          away, we keep the sign-in Google gives us, encrypted, on our servers.
+        </p>
+        <p>
+          We use information received from Google only to keep your calendars in
+          step. We do not sell it, use it for advertising or use it to train AI
+          models. Our staff do not read it unless you ask us to, or it is needed
+          for security or to comply with the law. Tekktopia&apos;s use and
+          transfer of information received from Google APIs adheres to the{" "}
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "#F97316", textDecoration: "none" }}
+          >
+            Google API Services User Data Policy
+          </a>, including the Limited Use requirements.
+        </p>
+        <p>
+          You can disconnect in the Calendar at any time. We then delete the
+          sign-in we kept, and events already copied stay in both calendars until
+          you delete them. You can also remove Tekktopia&apos;s access at{" "}
+          <a
+            href="https://myaccount.google.com/permissions"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "#F97316", textDecoration: "none" }}
+          >
+            myaccount.google.com/permissions
+          </a>.
+        </p>
+      </div>
+    ),
+  },
+  {
     heading: "Changes to This Policy",
     body: (
       <p>
