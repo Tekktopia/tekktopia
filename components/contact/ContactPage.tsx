@@ -295,7 +295,7 @@ export default function ContactPage() {
                     {/* Company + Phone row */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <Field id="company" label="Company"        type="text"  name="company" placeholder="Acme Ltd"                       state={state} isLight={isLight} />
-                      <Field id="phone"   label="Phone (optional)" type="tel" name="phone"   placeholder="+234 800 000 0000"              state={state} isLight={isLight} />
+                      <Field id="phone"   label="Phone (optional)" type="tel" name="phone"   placeholder="Your phone number"              state={state} isLight={isLight} />
                     </div>
 
                     {/* Service interest */}
